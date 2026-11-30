@@ -1,0 +1,116 @@
+--- stopReason 分布（直近8分） ---
+     30 "stopReason": "end_turn"
+     10 "stopReason": "max_tokens"
+--- エラー行 ---
+0
+--- 応答時間（バージョン別・コールドスタート除く） ---
+Duration: 491.15 ms
+Duration: 492 ms
+Duration: 360.08 ms
+Duration: 361 ms
+Duration: 444.93 ms
+Duration: 445 ms
+Duration: 481.68 ms
+Duration: 482 ms
+Duration: 377.34 ms
+Duration: 378 ms
+Duration: 550.06 ms
+Duration: 551 ms
+Duration: 1088.31 ms
+Duration: 1089 ms
+Duration: 622.17 ms
+Duration: 623 ms
+Duration: 679.16 ms
+Duration: 680 ms
+Duration: 608.19 ms
+Duration: 609 ms
+Duration: 3376.50 ms
+Duration: 3377 ms
+Duration: 2322.67 ms
+Duration: 2323 ms
+Duration: 2482.96 ms
+Duration: 2483 ms
+Duration: 2661.08 ms
+Duration: 2662 ms
+Duration: 2082.68 ms
+Duration: 2083 ms
+Duration: 2891.80 ms
+Duration: 2892 ms
+Duration: 2705.65 ms
+Duration: 2706 ms
+Duration: 2417.18 ms
+Duration: 2418 ms
+Duration: 3251.70 ms
+Duration: 3252 ms
+Duration: 4432.93 ms
+Duration: 4433 ms
+Duration: 3690.80 ms
+Duration: 3691 ms
+Duration: 2654.15 ms
+Duration: 2655 ms
+Duration: 1864.27 ms
+Duration: 1865 ms
+Duration: 2263.03 ms
+Duration: 2264 ms
+Duration: 3450.98 ms
+Duration: 3451 ms
+Duration: 3028.72 ms
+Duration: 3029 ms
+Duration: 2541.08 ms
+Duration: 2542 ms
+Duration: 3824.95 ms
+Duration: 3825 ms
+Duration: 2631.28 ms
+Duration: 2632 ms
+Duration: 469.28 ms
+Duration: 470 ms
+Duration: 3342.61 ms
+Duration: 3343 ms
+Duration: 3386.93 ms
+Duration: 3387 ms
+Duration: 3456.76 ms
+Duration: 3457 ms
+Duration: 476.11 ms
+Duration: 477 ms
+Duration: 2358.90 ms
+Duration: 2359 ms
+Duration: 2408.55 ms
+Duration: 2409 ms
+Duration: 2691.05 ms
+Duration: 2692 ms
+Duration: 537.97 ms
+Duration: 538 ms
+Duration: 465.85 ms
+Duration: 466 ms
+--- コールドスタート行 ---
+Duration: 4876.58 ms	Billed Duration: 5175 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	Init Duration: 298.13 ms
+--- 使用モデルと stopReason の組 ---
+      1 Using model: us.amazon.nova-lite-v1 "stopReason": "end_turn", "usage": {"inputTokens": 1, "outputTokens": 180, "totalTokens": 181, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}
+      1 Using model: us.amazon.nova-lite-v1 "stopReason": "end_turn", "usage": {"inputTokens": 1, "outputTokens": 38, "totalTokens": 39, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}
+      2 Using model: us.amazon.nova-lite-v1 "stopReason": "end_turn", "usage": {"inputTokens": 1, "outputTokens": 50, "totalTokens": 51, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}
+      1 Using model: us.amazon.nova-lite-v1 "stopReason": "end_turn", "usage": {"inputTokens": 1, "outputTokens": 52, "totalTokens": 53, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}
+      1 Using model: us.amazon.nova-lite-v1 "stopReason": "end_turn", "usage": {"inputTokens": 5, "outputTokens": 252, "totalTokens": 257, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}
+      1 Using model: us.amazon.nova-lite-v1 "stopReason": "end_turn", "usage": {"inputTokens": 5, "outputTokens": 258, "totalTokens": 263, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}
+      1 Using model: us.amazon.nova-lite-v1 "stopReason": "end_turn", "usage": {"inputTokens": 5, "outputTokens": 285, "totalTokens": 290, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}
+      1 Using model: us.amazon.nova-lite-v1 "stopReason": "end_turn", "usage": {"inputTokens": 5, "outputTokens": 297, "totalTokens": 302, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}
+      1 Using model: us.amazon.nova-lite-v1 "stopReason": "end_turn", "usage": {"inputTokens": 5, "outputTokens": 306, "totalTokens": 311, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}
+      1 Using model: us.amazon.nova-lite-v1 "stopReason": "end_turn", "usage": {"inputTokens": 5, "outputTokens": 324, "totalTokens": 329, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}
+      1 Using model: us.amazon.nova-lite-v1 "stopReason": "end_turn", "usage": {"inputTokens": 5, "outputTokens": 331, "totalTokens": 336, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}
+      1 Using model: us.amazon.nova-lite-v1 "stopReason": "end_turn", "usage": {"inputTokens": 5, "outputTokens": 338, "totalTokens": 343, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}
+      1 Using model: us.amazon.nova-lite-v1 "stopReason": "end_turn", "usage": {"inputTokens": 5, "outputTokens": 340, "totalTokens": 345, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}
+      1 Using model: us.amazon.nova-lite-v1 "stopReason": "end_turn", "usage": {"inputTokens": 5, "outputTokens": 341, "totalTokens": 346, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}
+      1 Using model: us.amazon.nova-lite-v1 "stopReason": "end_turn", "usage": {"inputTokens": 5, "outputTokens": 356, "totalTokens": 361, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}
+      1 Using model: us.amazon.nova-lite-v1 "stopReason": "end_turn", "usage": {"inputTokens": 5, "outputTokens": 357, "totalTokens": 362, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}
+      1 Using model: us.amazon.nova-lite-v1 "stopReason": "end_turn", "usage": {"inputTokens": 5, "outputTokens": 365, "totalTokens": 370, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}
+      1 Using model: us.amazon.nova-lite-v1 "stopReason": "end_turn", "usage": {"inputTokens": 5, "outputTokens": 380, "totalTokens": 385, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}
+      1 Using model: us.amazon.nova-lite-v1 "stopReason": "end_turn", "usage": {"inputTokens": 5, "outputTokens": 382, "totalTokens": 387, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}
+      1 Using model: us.amazon.nova-lite-v1 "stopReason": "end_turn", "usage": {"inputTokens": 5, "outputTokens": 393, "totalTokens": 398, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}
+      1 Using model: us.amazon.nova-lite-v1 "stopReason": "end_turn", "usage": {"inputTokens": 5, "outputTokens": 400, "totalTokens": 405, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}
+      1 Using model: us.amazon.nova-lite-v1 "stopReason": "end_turn", "usage": {"inputTokens": 5, "outputTokens": 410, "totalTokens": 415, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}
+      1 Using model: us.amazon.nova-lite-v1 "stopReason": "end_turn", "usage": {"inputTokens": 5, "outputTokens": 424, "totalTokens": 429, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}
+      1 Using model: us.amazon.nova-lite-v1 "stopReason": "end_turn", "usage": {"inputTokens": 5, "outputTokens": 426, "totalTokens": 431, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}
+      5 Using model: us.amazon.nova-lite-v1 "stopReason": "max_tokens", "usage": {"inputTokens": 5, "outputTokens": 16, "totalTokens": 21, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}
+      5 Using model: us.amazon.nova-lite-v1 "stopReason": "max_tokens", "usage": {"inputTokens": 5, "outputTokens": 512, "totalTokens": 517, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}
+      2 Using model: us.amazon.nova-micro-v1 "stopReason": "end_turn", "usage": {"inputTokens": 1, "outputTokens": 31, "totalTokens": 32, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}
+      2 Using model: us.amazon.nova-micro-v1 "stopReason": "end_turn", "usage": {"inputTokens": 1, "outputTokens": 32, "totalTokens": 33, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}
+      1 Using model: us.amazon.nova-micro-v1 "stopReason": "end_turn", "usage": {"inputTokens": 1, "outputTokens": 54, "totalTokens": 55, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}

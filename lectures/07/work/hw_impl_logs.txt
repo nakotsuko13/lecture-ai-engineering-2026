@@ -1,0 +1,6 @@
+Using model: us.amazon.nova-lite-v1:0
+	Bedrock response: {"output": {"message": {"content": [{"text": "AIE2026は、東京工業大学の国際交流センターが提供する英語による授業で、日本の文化や社会について学ぶ機会を提供しています。"}], "role": "assistant"}}, "stopReason": "end_turn", "usage": {"inputTokens": 15, "outputTokens": 39, "totalTokens": 54, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}
+	Using model: us.amazon.nova-lite-v1:0
+	Bedrock response: {"output": {"message": {"content": [{"text": "AIE2026は、AIエンジニア養成講座で、人工知能分野における実践的なスキルと知識を習得するためのプログラムです。"}], "role": "assistant"}}, "stopReason": "end_turn", "usage": {"inputTokens": 15, "outputTokens": 43, "totalTokens": 58, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}
+	Using model: us.amazon.nova-micro-v1:0
+Bedrock response: {"output": {"message": {"content": [{"text": "AIE2026は、人工知能とエマージングテクノロジーに関する国際会議であり、最新の研究成果や革新的なソリューションを共有し、グローバルなネットワークを形成することを目的としています。"}], "role": "assistant"}}, "stopReason": "end_turn", "usage": {"inputTokens": 15, "outputTokens": 58, "totalTokens": 73, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}

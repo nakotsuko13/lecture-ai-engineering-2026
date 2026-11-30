@@ -1,0 +1,132 @@
+[0m[1mdata.archive_file.chat_lambda: Reading...[0m[0m
+[0m[1mdata.archive_file.chat_lambda: Read complete after 0s [id=132aac2ebff3522d5e956c731e0b20a40f2e92ae][0m
+[0m[1mdata.aws_caller_identity.current: Reading...[0m[0m
+[0m[1mdata.aws_cloudfront_response_headers_policy.security_headers: Reading...[0m[0m
+[0m[1mdata.aws_region.current: Reading...[0m[0m
+[0m[1mdata.aws_cloudfront_cache_policy.caching_optimized: Reading...[0m[0m
+[0m[1mdata.aws_iam_policy_document.lambda_assume_role: Reading...[0m[0m
+[0m[1mdata.aws_iam_policy_document.chat_lambda_bedrock: Reading...[0m[0m
+[0m[1maws_cloudwatch_log_group.chat_lambda: Refreshing state... [id=/aws/lambda/simplechat-chat][0m
+[0m[1maws_api_gateway_rest_api.chatbot: Refreshing state... [id=zm1jsclyh7][0m
+[0m[1maws_s3_bucket.website: Refreshing state... [id=simplechat-web-47b580e3802420812af1e90c97][0m
+[0m[1maws_cognito_user_pool.chatbot: Refreshing state... [id=us-east-1_H9gVjagiS][0m
+[0m[1mdata.aws_iam_policy_document.lambda_assume_role: Read complete after 0s [id=2690255455][0m
+[0m[1mdata.aws_region.current: Read complete after 0s [id=us-east-1][0m
+[0m[1mdata.aws_iam_policy_document.chat_lambda_bedrock: Read complete after 0s [id=2339839421][0m
+[0m[1maws_iam_role.chat_lambda: Refreshing state... [id=simplechat-chat-lambda-role][0m
+[0m[1mdata.aws_caller_identity.current: Read complete after 1s [id=806338158879][0m
+[0m[1maws_cloudfront_origin_access_control.website: Refreshing state... [id=E10B1S1B6XVAFP][0m
+[0m[1maws_api_gateway_resource.chat: Refreshing state... [id=atlewe][0m
+[0m[1maws_api_gateway_gateway_response.cors["DEFAULT_5XX"]: Refreshing state... [id=aggr-zm1jsclyh7-DEFAULT_5XX][0m
+[0m[1maws_api_gateway_gateway_response.cors["DEFAULT_4XX"]: Refreshing state... [id=aggr-zm1jsclyh7-DEFAULT_4XX][0m
+[0m[1mdata.aws_cloudfront_cache_policy.caching_optimized: Read complete after 2s [id=658327ea-f89d-4fab-a63d-7e88639e58f6][0m
+[0m[1mdata.aws_cloudfront_response_headers_policy.security_headers: Read complete after 2s [id=67f7725c-6f97-4210-82d7-5512b31e9d03][0m
+[0m[1maws_api_gateway_method.options["root"]: Refreshing state... [id=agm-zm1jsclyh7-4kksjob7rf-OPTIONS][0m
+[0m[1maws_api_gateway_method.options["chat"]: Refreshing state... [id=agm-zm1jsclyh7-atlewe-OPTIONS][0m
+[0m[1maws_api_gateway_authorizer.cognito: Refreshing state... [id=fpoibv][0m
+[0m[1maws_cognito_user.allowed[0]: Refreshing state... [id=us-east-1_H9gVjagiS/lecture-practical-ai-engineering-aws+2428@weblab.t.u-tokyo.ac.jp][0m
+[0m[1maws_cognito_user_pool_client.chatbot: Refreshing state... [id=194uvkacpika5c2bjo71j1014r][0m
+[0m[1maws_api_gateway_method_response.options["root"]: Refreshing state... [id=agmr-zm1jsclyh7-4kksjob7rf-OPTIONS-204][0m
+[0m[1maws_api_gateway_method_response.options["chat"]: Refreshing state... [id=agmr-zm1jsclyh7-atlewe-OPTIONS-204][0m
+[0m[1maws_api_gateway_integration.options["chat"]: Refreshing state... [id=agi-zm1jsclyh7-atlewe-OPTIONS][0m
+[0m[1maws_api_gateway_integration.options["root"]: Refreshing state... [id=agi-zm1jsclyh7-4kksjob7rf-OPTIONS][0m
+[0m[1maws_api_gateway_method.chat_post: Refreshing state... [id=agm-zm1jsclyh7-atlewe-POST][0m
+[0m[1maws_iam_role_policy.chat_lambda_bedrock: Refreshing state... [id=simplechat-chat-lambda-role:bedrock-invoke][0m
+[0m[1maws_iam_role_policy_attachment.chat_lambda_basic: Refreshing state... [id=simplechat-chat-lambda-role/arn:aws:iam::aws:policy/service-role/AWSLambdaBasicExecutionRole][0m
+[0m[1maws_api_gateway_integration_response.options["chat"]: Refreshing state... [id=agir-zm1jsclyh7-atlewe-OPTIONS-204][0m
+[0m[1maws_api_gateway_integration_response.options["root"]: Refreshing state... [id=agir-zm1jsclyh7-4kksjob7rf-OPTIONS-204][0m
+[0m[1maws_lambda_function.chat: Refreshing state... [id=simplechat-chat][0m
+[0m[1maws_lambda_permission.api_gateway: Refreshing state... [id=AllowAPIGatewayInvoke][0m
+[0m[1maws_api_gateway_integration.chat_post: Refreshing state... [id=agi-zm1jsclyh7-atlewe-POST][0m
+[0m[1maws_api_gateway_deployment.chatbot: Refreshing state... [id=7gxs2h][0m
+[0m[1maws_api_gateway_stage.prod: Refreshing state... [id=ags-zm1jsclyh7-prod][0m
+[0m[1maws_s3_object.index_html: Refreshing state... [id=simplechat-web-47b580e3802420812af1e90c97/index.html][0m
+[0m[1maws_s3_bucket_public_access_block.website: Refreshing state... [id=simplechat-web-47b580e3802420812af1e90c97][0m
+[0m[1maws_s3_object.frontend["assets/index-CcxwEGk7.css"]: Refreshing state... [id=simplechat-web-47b580e3802420812af1e90c97/assets/index-CcxwEGk7.css][0m
+[0m[1maws_s3_object.config_js: Refreshing state... [id=simplechat-web-47b580e3802420812af1e90c97/config.js][0m
+[0m[1maws_s3_object.frontend["assets/index-Y9S7VBKr.js"]: Refreshing state... [id=simplechat-web-47b580e3802420812af1e90c97/assets/index-Y9S7VBKr.js][0m
+[0m[1maws_s3_bucket_cors_configuration.website: Refreshing state... [id=simplechat-web-47b580e3802420812af1e90c97][0m
+[0m[1maws_cloudfront_distribution.website: Refreshing state... [id=E3M5YDW36S0JS9][0m
+[0m[1mdata.aws_iam_policy_document.website_bucket: Reading...[0m[0m
+[0m[1mdata.aws_iam_policy_document.website_bucket: Read complete after 0s [id=3113880182][0m
+[0m[1maws_s3_bucket_policy.website: Refreshing state... [id=simplechat-web-47b580e3802420812af1e90c97][0m
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  [32m+[0m create[0m
+  [33m~[0m update in-place[0m
+[31m-[0m/[32m+[0m destroy and then create replacement[0m
+[32m+[0m/[31m-[0m create replacement and then destroy[0m
+
+Terraform will perform the following actions:
+
+[1m  # aws_api_gateway_deployment.chatbot[0m must be [1m[31mreplaced[0m
+[0m[32m+[0m/[31m-[0m[0m resource "aws_api_gateway_deployment" "chatbot" {
+      [33m~[0m[0m created_date = "2026-11-30T12:40:40Z" -> (known after apply)
+      [33m~[0m[0m id           = "7gxs2h" -> (known after apply)
+      [33m~[0m[0m triggers     = {
+          [31m-[0m[0m "redeployment" = "2c8e863402c1a86db2498c7bb2baf85429d13d84"
+        } -> (known after apply) [31m# forces replacement[0m[0m
+        [90m# (3 unchanged attributes hidden)[0m[0m
+    }
+
+[1m  # aws_api_gateway_integration.chat_post[0m will be updated in-place
+[0m  [33m~[0m[0m resource "aws_api_gateway_integration" "chat_post" {
+        id                      = "agi-zm1jsclyh7-atlewe-POST"
+      [33m~[0m[0m uri                     = "arn:aws:apigateway:us-east-1:lambda:path/2015-03-31/functions/arn:aws:lambda:us-east-1:806338158879:function:simplechat-chat/invocations" -> (known after apply)
+        [90m# (18 unchanged attributes hidden)[0m[0m
+    }
+
+[1m  # aws_api_gateway_stage.prod[0m will be updated in-place
+[0m  [33m~[0m[0m resource "aws_api_gateway_stage" "prod" {
+      [33m~[0m[0m deployment_id         = "7gxs2h" -> (known after apply)
+        id                    = "ags-zm1jsclyh7-prod"
+        tags                  = {}
+        [90m# (15 unchanged attributes hidden)[0m[0m
+    }
+
+[1m  # aws_lambda_alias.live[0m will be created
+[0m  [32m+[0m[0m resource "aws_lambda_alias" "live" {
+      [32m+[0m[0m arn              = (known after apply)
+      [32m+[0m[0m function_name    = "simplechat-chat"
+      [32m+[0m[0m function_version = (known after apply)
+      [32m+[0m[0m id               = (known after apply)
+      [32m+[0m[0m invoke_arn       = (known after apply)
+      [32m+[0m[0m name             = "live"
+      [32m+[0m[0m region           = "us-east-1"
+    }
+
+[1m  # aws_lambda_function.chat[0m will be updated in-place
+[0m  [33m~[0m[0m resource "aws_lambda_function" "chat" {
+        id                             = "simplechat-chat"
+      [33m~[0m[0m publish                        = false [33m->[0m[0m true
+      [33m~[0m[0m qualified_arn                  = "arn:aws:lambda:us-east-1:806338158879:function:simplechat-chat:$LATEST" -> (known after apply)
+      [33m~[0m[0m qualified_invoke_arn           = "arn:aws:apigateway:us-east-1:lambda:path/2015-03-31/functions/arn:aws:lambda:us-east-1:806338158879:function:simplechat-chat:$LATEST/invocations" -> (known after apply)
+        tags                           = {}
+      [33m~[0m[0m version                        = "$LATEST" -> (known after apply)
+        [90m# (28 unchanged attributes hidden)[0m[0m
+
+        [90m# (4 unchanged blocks hidden)[0m[0m
+    }
+
+[1m  # aws_lambda_permission.api_gateway[0m must be [1m[31mreplaced[0m
+[0m[31m-[0m/[32m+[0m[0m resource "aws_lambda_permission" "api_gateway" {
+      [33m~[0m[0m id                  = "AllowAPIGatewayInvoke" -> (known after apply)
+      [32m+[0m[0m qualifier           = "live" [31m# forces replacement[0m[0m
+      [32m+[0m[0m statement_id_prefix = (known after apply)
+        [90m# (6 unchanged attributes hidden)[0m[0m
+    }
+
+[1mPlan:[0m [0m3 to add, 3 to change, 2 to destroy.
+
+Changes to Outputs:
+  [32m+[0m[0m chat_lambda_latest_version = (known after apply)
+[90m
+─────────────────────────────────────────────────────────────────────────────[0m
+
+Saved the plan to: day7.tfplan
+
+To perform exactly these actions, run the following command to apply:
+    terraform apply "day7.tfplan"
+Releasing state lock. This may take a few moments...
+plan_exit=0

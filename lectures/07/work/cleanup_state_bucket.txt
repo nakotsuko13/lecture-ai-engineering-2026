@@ -1,0 +1,8 @@
+AWS アカウント : 806338158879
+state バケット : simplechat-tfstate-806338158879-us-east-1
+
+state に管理中のリソースはありません。
+Versions: 46 件を削除しました。
+DeleteMarkers: 30 件を削除しました。
+バケット simplechat-tfstate-806338158879-us-east-1 を削除しました。
+bucket_exit=0
