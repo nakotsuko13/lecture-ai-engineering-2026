@@ -77,6 +77,8 @@ resource "aws_lambda_function" "chat" {
   handler     = "index.lambda_handler"
   timeout     = var.lambda_timeout_seconds
   memory_size = 128
+  # 発展2: 変更のたびに新しいバージョンを作り、エイリアス live で呼び先を切り替えられるようにする
+  publish = true
 
   filename         = data.archive_file.chat_lambda.output_path
   source_code_hash = data.archive_file.chat_lambda.output_base64sha256

@@ -1,0 +1,24 @@
+[0m[1maws_lambda_alias.live: Modifying... [id=arn:aws:lambda:us-east-1:806338158879:function:simplechat-chat:live][0m[0m
+[0m[1maws_lambda_alias.live: Modifications complete after 1s [id=arn:aws:lambda:us-east-1:806338158879:function:simplechat-chat:live][0m
+Releasing state lock. This may take a few moments...
+[0m[1m[32m
+Apply complete! Resources: 0 added, 1 changed, 0 destroyed.[0m
+[0m[1m[32m
+Outputs:
+
+[0mapi_gateway_url = "https://zm1jsclyh7.execute-api.us-east-1.amazonaws.com/prod/"
+aws_account_id = "806338158879"
+aws_region = "us-east-1"
+chat_api_endpoint = "https://zm1jsclyh7.execute-api.us-east-1.amazonaws.com/prod/chat"
+chat_lambda_function_name = "simplechat-chat"
+chat_lambda_latest_version = "2"
+cloudfront_distribution_id = "E3M5YDW36S0JS9"
+cloudfront_url = "https://d1djd8rd2jjt42.cloudfront.net"
+model_id = "us.amazon.nova-micro-v1:0"
+user_pool_client_id = "194uvkacpika5c2bjo71j1014r"
+user_pool_id = "us-east-1_H9gVjagiS"
+website_bucket_name = "simplechat-web-47b580e3802420812af1e90c97"
+apply_exit=0
+[0mTerraform has compared your real infrastructure against your configuration
+and found no differences, so no changes are needed.
+Releasing state lock. This may take a few moments...

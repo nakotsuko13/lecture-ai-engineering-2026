@@ -1,0 +1,6 @@
+Using model: us.amazon.nova-micro-v1:0
+	Using model: us.amazon.nova-lite-v1:0
+	Using model: gemini-3.5-flash-lite
+	Loaded Gemini API key from Secrets Manager
+	Gemini response: {"finishReason": "STOP", "usage": {"promptTokenCount": 6, "candidatesTokenCount": 506, "totalTokenCount": 512, "promptTokensDetails": [{"modality": "TEXT", "tokenCount": 6}], "serviceTier": "standard"}, "text": "**LoRA（ローラ）**とは、「Low-Rank Adaptation（低ランク適応）」の略で、AI（特に大規模言語モデルや画像生成AI）のパラメータを**効率的に追加・微調整（ファインチューニング）するための技術**です。\n\n一言で言うと、**「AIの本体をいじらずに、AIに『特定のスキルや絵柄』を後付けするためのアタッチメント（追加パーツ）」**のようなものです。\n\n---\n\n### なぜLoRAがすごいのか？（従来の課題と解決）\n\nこれまでのAIのカスタマイズには大きな問題がありました。それは**「お金と時間がかかる」**ということです。\n\n*   **従来のファインチューニング:**"}
+

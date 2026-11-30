@@ -1,0 +1,9 @@
+Using model: us.amazon.nova-lite-v1:0
+	Switching to the shared Bedrock role (temporary, for lecture 7): arn:aws:iam::801829805030:role/simplechat-shared-bedrock
+	Bedrock response: {"output": {"message": {"content": [{"text": "AIE2026は、東京工業大学の国際交流センターが提供する英語による授業で、日本の文化や社会について学ぶ機会を提供しています。"}], "role": "assistant"}}, "stopReason": "end_turn", "usage": {"inputTokens": 15, "outputTokens": 39, "totalTokens": 54, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}
+	REPORT RequestId: 116fc8c0-c731-4dba-a7cd-0b90507ddf50	Duration: 4651.28 ms	Billed Duration: 5000 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	Init Duration: 347.94 ms	
+	Using model: us.amazon.nova-lite-v1:0
+	Bedrock response: {"output": {"message": {"content": [{"text": "AIE2026は、AIエンジニア養成講座で、人工知能分野における実践的なスキルと知識を習得するためのプログラムです。"}], "role": "assistant"}}, "stopReason": "end_turn", "usage": {"inputTokens": 15, "outputTokens": 43, "totalTokens": 58, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}
+	REPORT RequestId: 8a404f39-cc26-4575-9433-7ea4d8393640	Duration: 607.79 ms	Billed Duration: 608 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	
+
+exit=0

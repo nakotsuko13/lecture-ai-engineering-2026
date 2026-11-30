@@ -1,0 +1,69 @@
+Using model: gemini-3.5-flash-lite
+	REPORT RequestId: e2b82736-f5b6-4fb2-a555-f20d292cdc33	Duration: 4439.37 ms	Billed Duration: 4781 ms	Memory Size: 128 MB	Max Memory Used: 91 MB	Init Duration: 340.66 ms	
+	Using model: us.amazon.nova-lite-v1:0
+	Switching to the shared Bedrock role (temporary, for lecture 7): arn:aws:iam::801829805030:role/simplechat-shared-bedrock
+	REPORT RequestId: afb9f7ee-ec30-455f-8599-cf0abd1b6321	Duration: 7763.36 ms	Billed Duration: 8128 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	Init Duration: 363.69 ms	
+	Using model: us.amazon.nova-lite-v1:0
+	Switching to the shared Bedrock role (temporary, for lecture 7): arn:aws:iam::801829805030:role/simplechat-shared-bedrock
+	REPORT RequestId: 97b5d5b0-feb2-436a-969f-f5bee69641e6	Duration: 7513.36 ms	Billed Duration: 7849 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	Init Duration: 334.66 ms	
+	Using model: us.amazon.nova-lite-v1:0
+	REPORT RequestId: 670bc270-9146-41b8-85b0-a0c74d98aa83	Duration: 645.90 ms	Billed Duration: 646 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	
+	Using model: us.amazon.nova-micro-v1:0
+	Switching to the shared Bedrock role (temporary, for lecture 7): arn:aws:iam::801829805030:role/simplechat-shared-bedrock
+	REPORT RequestId: ec851291-f76e-4b09-8fa7-386e575872e6	Duration: 5113.91 ms	Billed Duration: 5388 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	Init Duration: 273.22 ms	
+	Using model: us.amazon.nova-lite-v1:0
+	REPORT RequestId: 5e6c2983-0cbc-4644-ae0c-23edf1dc6080	Duration: 1151.86 ms	Billed Duration: 1152 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	
+	Using model: us.amazon.nova-lite-v1:0
+	REPORT RequestId: ba513323-cde4-45f5-beb0-b43b34111bb8	Duration: 629.40 ms	Billed Duration: 630 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	
+	Using model: us.amazon.nova-lite-v1:0
+	REPORT RequestId: a951eb49-9ab3-4ff8-a229-156eaabd8715	Duration: 903.22 ms	Billed Duration: 904 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	
+	Using model: us.amazon.nova-lite-v1:0
+	REPORT RequestId: ff32b26d-d64b-4971-b1b3-fd4966b45981	Duration: 582.80 ms	Billed Duration: 583 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	
+	Using model: us.amazon.nova-lite-v1:0
+	REPORT RequestId: 90e501e2-3e00-491d-ba22-526044829cc3	Duration: 1673.95 ms	Billed Duration: 1674 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	
+	Using model: us.amazon.nova-lite-v1:0
+	REPORT RequestId: 93bd8f49-8911-4e8e-a3f9-27d5518cb407	Duration: 468.94 ms	Billed Duration: 469 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	
+	Using model: us.amazon.nova-micro-v1:0
+	REPORT RequestId: c500fd00-6e11-49ec-84f7-1f0ae57ef1b8	Duration: 451.18 ms	Billed Duration: 452 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	
+	Using model: us.amazon.nova-lite-v1:0
+	REPORT RequestId: 4e71af86-0071-47ea-813b-39c479c1d3ed	Duration: 690.72 ms	Billed Duration: 691 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	
+	Using model: us.amazon.nova-lite-v1:0
+	REPORT RequestId: 8c984ad8-f925-483c-9d04-7f6b8f0f83cf	Duration: 488.77 ms	Billed Duration: 489 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	
+	Using model: us.amazon.nova-lite-v1:0
+	REPORT RequestId: 20944216-0117-4d41-b383-5388333dcb42	Duration: 527.59 ms	Billed Duration: 528 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	
+	Using model: us.amazon.nova-lite-v1:0
+	REPORT RequestId: 3396f510-7913-42ca-897c-ddd217d6912c	Duration: 601.82 ms	Billed Duration: 602 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	
+	Using model: us.amazon.nova-lite-v1:0
+	REPORT RequestId: 6d1ab06c-0093-4d71-bae6-977edb824a21	Duration: 802.68 ms	Billed Duration: 803 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	
+	Using model: us.amazon.nova-lite-v1:0
+	REPORT RequestId: e6fc958d-d50c-4180-880d-067ba673095a	Duration: 632.65 ms	Billed Duration: 633 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	
+	Using model: us.amazon.nova-lite-v1:0
+	REPORT RequestId: ef055d33-4e6a-4109-a927-88010598f940	Duration: 658.71 ms	Billed Duration: 659 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	
+	Using model: us.amazon.nova-lite-v1:0
+	REPORT RequestId: a9643b72-ef11-4517-be3f-9ffa1560218d	Duration: 535.97 ms	Billed Duration: 536 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	
+	Using model: us.amazon.nova-lite-v1:0
+	REPORT RequestId: 39b28d6d-aa43-42fd-8deb-5a31cdf6f338	Duration: 535.25 ms	Billed Duration: 536 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	
+	Using model: us.amazon.nova-lite-v1:0
+	REPORT RequestId: aa6a639a-6c88-4472-a11f-3257d3673050	Duration: 610.00 ms	Billed Duration: 611 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	
+	Using model: us.amazon.nova-lite-v1:0
+	REPORT RequestId: cfaa3554-245e-48d9-b96b-ef931505be8a	Duration: 1393.67 ms	Billed Duration: 1394 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	
+	Using model: us.amazon.nova-lite-v1:0
+	REPORT RequestId: 9544bf2e-9d90-415a-9a42-fd6a365bb760	Duration: 625.06 ms	Billed Duration: 626 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	
+	Using model: us.amazon.nova-lite-v1:0
+	REPORT RequestId: b5546202-10cd-4d3d-a323-db4171bbd881	Duration: 577.84 ms	Billed Duration: 578 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	
+	Using model: us.amazon.nova-lite-v1:0
+	REPORT RequestId: f30328eb-cf85-490c-9cf9-7d4b186549c2	Duration: 849.32 ms	Billed Duration: 850 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	
+	Using model: us.amazon.nova-lite-v1:0
+	REPORT RequestId: f4949424-eae9-4522-861b-33b3b5a33366	Duration: 1014.63 ms	Billed Duration: 1015 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	
+	Using model: us.amazon.nova-lite-v1:0
+	REPORT RequestId: b8259db4-846b-4998-951d-7bc07d5e6a3d	Duration: 770.16 ms	Billed Duration: 771 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	
+	Using model: us.amazon.nova-micro-v1:0
+	REPORT RequestId: 28fce97b-06b9-4f8e-b478-15ddcb0296d5	Duration: 432.61 ms	Billed Duration: 433 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	
+	Using model: us.amazon.nova-lite-v1:0
+	REPORT RequestId: 077af2dc-540f-4db0-b948-99c89581afc0	Duration: 515.46 ms	Billed Duration: 516 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	
+	Using model: us.amazon.nova-lite-v1:0
+	REPORT RequestId: 1998d195-2fb4-491a-9fd0-1f31f17ef8f3	Duration: 590.20 ms	Billed Duration: 591 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	
+	Using model: us.amazon.nova-lite-v1:0
+	REPORT RequestId: 19819193-bd31-4f30-abe0-360952adb9cc	Duration: 545.79 ms	Billed Duration: 546 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	
+	Using model: us.amazon.nova-lite-v1:0
+	REPORT RequestId: c1646319-401d-4194-9a4e-245f29c67af4	Duration: 858.67 ms	Billed Duration: 859 ms	Memory Size: 128 MB	Max Memory Used: 92 MB	
