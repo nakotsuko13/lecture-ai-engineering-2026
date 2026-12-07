@@ -1,0 +1,11 @@
+{
+  "experiment": {
+    "experiment_id": "1",
+    "name": "lec08-gate",
+    "artifact_location": "file:///home/nako/matsuo/AIE2026/lecture-ai-engineering-2026/.cache/mlflow/artifacts",
+    "lifecycle_stage": "active",
+    "last_update_time": 1796650831389,
+    "creation_time": 1796650831389,
+    "workspace": "default"
+  }
+}

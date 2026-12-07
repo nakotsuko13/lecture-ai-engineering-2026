@@ -1,0 +1,14 @@
+2026/12/07 14:06:20 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at /home/nako/matsuo/.venv/lib/python3.12/site-packages/mlflow/assistant/skills/mlflow-trace-instrumentation/SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+2026/12/07 14:08:51 INFO mlflow.tracing.export.async_export_queue: Flushing the async trace logging queue before program exit. This may take a while...
+[条件] モデル gemini-3.1-flash-lite ／ 指示 b922c00126d0 ／ 評価セット data/eval/lec08_regression.jsonl v1 ／ コミット 6d8b381
+[段階0] テストを実行します（LLM を呼びません）
+  33 passed in 2.12s
+  ベースラインから変わったもの: モデル、行動（ツール）（答えが変わりうるので、段階1で測る必要があります）
+[段階1] 退行ケース 3 件で回答を作り、ルールで判定します（LLM を呼びます）
+  --- 1 回目 ---
+  モデルが混み合っています（503）。少し待ってから再実行してください。（60 秒待って再実行します）
+  モデルが混み合っています（503）。少し待ってから再実行してください。（60 秒待って再実行します）
+モデルが混み合っています（503）。少し待ってから再実行してください。
+gate_exit=2
