@@ -1,0 +1,7 @@
+=== run の比較 ===
+run: 出典の指示なし
+  instructions_sha: f5b3ae3f5037 / model: gemini-3.5-flash-lite
+  citation_rate: 0.0 / pass_rate: 0.0 / requests_per_question: 2.3333333333333335
+run: 6d8b381
+  instructions_sha: b922c00126d0 / model: gemini-3.5-flash-lite
+  citation_rate: 1.0 / pass_rate: 1.0 / requests_per_question: 2.0

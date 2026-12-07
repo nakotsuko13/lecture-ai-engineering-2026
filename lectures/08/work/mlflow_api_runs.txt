@@ -1,0 +1,188 @@
+{
+  "runs": [
+    {
+      "info": {
+        "run_uuid": "907af7d8b2c041a684b9c08e340e35b3",
+        "experiment_id": "1",
+        "run_name": "6d8b381",
+        "user_id": "nako",
+        "status": "FINISHED",
+        "start_time": 1796650831874,
+        "end_time": 1796650954732,
+        "artifact_uri": "file:///home/nako/matsuo/AIE2026/lecture-ai-engineering-2026/.cache/mlflow/artifacts/907af7d8b2c041a684b9c08e340e35b3/artifacts",
+        "lifecycle_stage": "active",
+        "run_id": "907af7d8b2c041a684b9c08e340e35b3"
+      },
+      "data": {
+        "metrics": [
+          {
+            "key": "pass_rate",
+            "value": 1.0,
+            "timestamp": 1796650952752,
+            "step": 0
+          },
+          {
+            "key": "citation_rate",
+            "value": 1.0,
+            "timestamp": 1796650952752,
+            "step": 0
+          },
+          {
+            "key": "expected_lecture_rate",
+            "value": 1.0,
+            "timestamp": 1796650952752,
+            "step": 0
+          },
+          {
+            "key": "search_error_rate",
+            "value": 0.0,
+            "timestamp": 1796650952752,
+            "step": 0
+          },
+          {
+            "key": "requests_per_question",
+            "value": 2.0,
+            "timestamp": 1796650952752,
+            "step": 0
+          },
+          {
+            "key": "searches_per_question",
+            "value": 1.0,
+            "timestamp": 1796650952752,
+            "step": 0
+          },
+          {
+            "key": "latency_sec",
+            "value": 5.223333333333334,
+            "timestamp": 1796650952752,
+            "step": 0
+          },
+          {
+            "key": "latency_sec_median",
+            "value": 3.75,
+            "timestamp": 1796650952752,
+            "step": 0
+          },
+          {
+            "key": "latency_sec_max",
+            "value": 8.3,
+            "timestamp": 1796650952752,
+            "step": 0
+          },
+          {
+            "key": "input_tokens",
+            "value": 9110.0,
+            "timestamp": 1796650952752,
+            "step": 0
+          },
+          {
+            "key": "output_tokens",
+            "value": 502.0,
+            "timestamp": 1796650952752,
+            "step": 0
+          },
+          {
+            "key": "cost_usd",
+            "value": 0.003988,
+            "timestamp": 1796650952752,
+            "step": 0
+          }
+        ],
+        "params": [
+          {
+            "key": "model",
+            "value": "gemini-3.5-flash-lite"
+          },
+          {
+            "key": "instructions_sha",
+            "value": "b922c00126d0"
+          },
+          {
+            "key": "tools_sha",
+            "value": "f1d3657ddf49"
+          },
+          {
+            "key": "index_sha",
+            "value": "600d7a3633d8"
+          },
+          {
+            "key": "embedding_model",
+            "value": "gemini-embedding-001 (768\u6b21\u5143)"
+          },
+          {
+            "key": "rag_top_k",
+            "value": "5"
+          },
+          {
+            "key": "eval_set",
+            "value": "data/eval/lec08_regression.jsonl v1"
+          },
+          {
+            "key": "eval_set_sha",
+            "value": "c30b872a05e2"
+          },
+          {
+            "key": "judge",
+            "value": "\u30eb\u30fc\u30eb\u5224\u5b9a\uff08LLM \u63a1\u70b9\u306a\u3057\uff09"
+          },
+          {
+            "key": "git_commit",
+            "value": "6d8b381"
+          },
+          {
+            "key": "git_dirty",
+            "value": "False"
+          },
+          {
+            "key": "repeat",
+            "value": "1"
+          },
+          {
+            "key": "model_version",
+            "value": "gemini-3.5-flash-lite"
+          }
+        ],
+        "tags": [
+          {
+            "key": "mlflow.user",
+            "value": "nako"
+          },
+          {
+            "key": "mlflow.source.name",
+            "value": "/home/nako/matsuo/AIE2026/lecture-ai-engineering-2026/app/gate.py"
+          },
+          {
+            "key": "mlflow.source.type",
+            "value": "LOCAL"
+          },
+          {
+            "key": "mlflow.source.git.commit",
+            "value": "6d8b38199ad28bf11c17366979cd6de224fc2d78"
+          },
+          {
+            "key": "mlflow.source.git.branch",
+            "value": "lec08"
+          },
+          {
+            "key": "mlflow.source.git.repoURL",
+            "value": "https://github.com/nakotsuko13/lecture-ai-engineering-2026.git"
+          },
+          {
+            "key": "mlflow.runName",
+            "value": "6d8b381"
+          },
+          {
+            "key": "gate",
+            "value": "pass"
+          },
+          {
+            "key": "stopped_at",
+            "value": "stage1"
+          }
+        ]
+      },
+      "inputs": {},
+      "outputs": {}
+    }
+  ]
+}

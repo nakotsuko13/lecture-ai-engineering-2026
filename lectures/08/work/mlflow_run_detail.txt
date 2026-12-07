@@ -1,0 +1,16 @@
+run_id: 907af7d8b2c041a684b9c08e340e35b3
+run_name: 6d8b381
+status: FINISHED / gate tag: pass
+model_version: gemini-3.5-flash-lite
+instructions_sha: b922c00126d0 / tools_sha: f1d3657ddf49
+eval_set: data/eval/lec08_regression.jsonl v1 / repeat: 1
+metric pass_rate: 1.0
+metric citation_rate: 1.0
+metric search_error_rate: 0.0
+metric requests_per_question: 2.0
+metric searches_per_question: 1.0
+metric latency_sec: 5.223333333333334
+metric latency_sec_median: 3.75
+metric latency_sec_max: 8.3
+metric input_tokens: 9110.0
+metric output_tokens: 502.0

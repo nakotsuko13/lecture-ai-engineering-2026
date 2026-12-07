@@ -1,0 +1,82 @@
+2026/12/07 13:42:50 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at /home/nako/matsuo/.venv/lib/python3.12/site-packages/mlflow/assistant/skills/mlflow-trace-instrumentation/SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+Registry store URI not provided. Using backend store URI.
+[MLflow] Security middleware enabled with default settings (localhost-only). To allow connections from other hosts, use --host 0.0.0.0 and configure --allowed-hosts and --cors-allowed-origins.
+2026/12/07 13:42:51 INFO mlflow.server.jobs.executor_registry: Available backends after discovery: docker, local
+2026/12/07 13:42:51 INFO mlflow.server.jobs.executor_registry: Job executor backend 'local' passed requirements check
+2026/12/07 13:42:51 INFO:     Uvicorn running on http://127.0.0.1:5000 (Press CTRL+C to quit)
+2026/12/07 13:42:51 INFO:     Started parent process [1834134]
+2026/12/07 13:42:51 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at /home/nako/matsuo/.venv/lib/python3.12/site-packages/mlflow/assistant/skills/mlflow-trace-instrumentation/SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/07 13:42:52 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at /home/nako/matsuo/.venv/lib/python3.12/site-packages/mlflow/assistant/skills/mlflow-trace-instrumentation/SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/07 13:42:52 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at /home/nako/matsuo/.venv/lib/python3.12/site-packages/mlflow/assistant/skills/mlflow-trace-instrumentation/SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/07 13:42:52 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at /home/nako/matsuo/.venv/lib/python3.12/site-packages/mlflow/assistant/skills/mlflow-trace-instrumentation/SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/07 13:42:52 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at /home/nako/matsuo/.venv/lib/python3.12/site-packages/mlflow/assistant/skills/mlflow-trace-instrumentation/SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+/home/nako/matsuo/.venv/lib/python3.12/site-packages/mlflow/server/fastapi_app.py:24: StarletteDeprecationWarning: starlette.middleware.wsgi is deprecated and will be removed in a future release. Please refer to https://github.com/abersheeran/a2wsgi as a replacement.
+  from starlette.middleware.wsgi import WSGIResponder, build_environ
+/home/nako/matsuo/.venv/lib/python3.12/site-packages/mlflow/server/fastapi_app.py:24: StarletteDeprecationWarning: starlette.middleware.wsgi is deprecated and will be removed in a future release. Please refer to https://github.com/abersheeran/a2wsgi as a replacement.
+  from starlette.middleware.wsgi import WSGIResponder, build_environ
+/home/nako/matsuo/.venv/lib/python3.12/site-packages/mlflow/server/fastapi_app.py:24: StarletteDeprecationWarning: starlette.middleware.wsgi is deprecated and will be removed in a future release. Please refer to https://github.com/abersheeran/a2wsgi as a replacement.
+  from starlette.middleware.wsgi import WSGIResponder, build_environ
+/home/nako/matsuo/.venv/lib/python3.12/site-packages/mlflow/server/fastapi_app.py:24: StarletteDeprecationWarning: starlette.middleware.wsgi is deprecated and will be removed in a future release. Please refer to https://github.com/abersheeran/a2wsgi as a replacement.
+  from starlette.middleware.wsgi import WSGIResponder, build_environ
+2026/12/07 13:42:52 INFO:     Started server process [1834139]
+2026/12/07 13:42:52 INFO:     Waiting for application startup.
+2026/12/07 13:42:52 INFO:     Started server process [1834137]
+2026/12/07 13:42:52 INFO:     Waiting for application startup.
+2026/12/07 13:42:52 INFO:     Started server process [1834138]
+2026/12/07 13:42:52 INFO:     Waiting for application startup.
+2026/12/07 13:42:52 INFO:     Started server process [1834140]
+2026/12/07 13:42:52 INFO:     Waiting for application startup.
+2026/12/07 13:42:52 INFO:     Application startup complete.
+2026/12/07 13:42:52 INFO:     Application startup complete.
+2026/12/07 13:42:52 INFO:     Application startup complete.
+2026/12/07 13:42:52 INFO:     Application startup complete.
+2026/12/07 13:42:53 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at /home/nako/matsuo/.venv/lib/python3.12/site-packages/mlflow/assistant/skills/mlflow-trace-instrumentation/SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/07 13:42:53 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at /home/nako/matsuo/.venv/lib/python3.12/site-packages/mlflow/assistant/skills/mlflow-trace-instrumentation/SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/07 13:42:53 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at /home/nako/matsuo/.venv/lib/python3.12/site-packages/mlflow/assistant/skills/mlflow-trace-instrumentation/SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/07 13:42:53 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at /home/nako/matsuo/.venv/lib/python3.12/site-packages/mlflow/assistant/skills/mlflow-trace-instrumentation/SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/07 13:42:53 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at /home/nako/matsuo/.venv/lib/python3.12/site-packages/mlflow/assistant/skills/mlflow-trace-instrumentation/SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/07 13:42:53 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at /home/nako/matsuo/.venv/lib/python3.12/site-packages/mlflow/assistant/skills/mlflow-trace-instrumentation/SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/07 13:42:53 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at /home/nako/matsuo/.venv/lib/python3.12/site-packages/mlflow/assistant/skills/mlflow-trace-instrumentation/SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/07 13:42:53 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at /home/nako/matsuo/.venv/lib/python3.12/site-packages/mlflow/assistant/skills/mlflow-trace-instrumentation/SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/07 13:42:53 INFO mlflow.server.jobs.utils: Registered online_scoring_scheduler periodic task (runs every 1 minute)
+2026/12/07 13:42:53 INFO mlflow.server.jobs.utils: Registered trace_archival_scheduler periodic task (polls every 1 minute and no-ops when trace archival is disabled or unconfigured)
+2026/12/07 13:42:53 INFO mlflow.server.jobs.utils: Registered issue_detection_scheduler periodic task (polls every 15 minutes and no-ops when no experiment has a detection schedule)
+2026/12/07 13:42:53 INFO mlflow.server.jobs.utils: SQL trace rollup scheduler was not registered because rollups are disabled
+2026/12/07 13:43:15 INFO:     127.0.0.1:57200 - "GET /api/2.0/mlflow/experiments/get-by-name?experiment_name=lec08-gate HTTP/1.1" 200 OK
+2026/12/07 13:44:12 INFO:     127.0.0.1:50558 - "POST /api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/07 13:45:06 INFO:     127.0.0.1:51930 - "POST /api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/07 13:45:06 INFO:     127.0.0.1:51944 - "GET /api/2.0/mlflow/runs/get?run_id=907af7d8b2c041a684b9c08e340e35b3 HTTP/1.1" 200 OK
+2026/12/07 13:45:27 INFO:     127.0.0.1:40248 - "GET /api/2.0/mlflow/experiments/get-by-name?experiment_name=lec08-gate HTTP/1.1" 200 OK
+2026/12/07 13:45:32 INFO:     127.0.0.1:40262 - "GET /api/2.0/mlflow/experiments/get-by-name?experiment_name=lec08-gate HTTP/1.1" 200 OK
+2026/12/07 13:45:32 INFO:     127.0.0.1:40262 - "POST /api/3.0/mlflow/traces/search HTTP/1.1" 200 OK
+2026/12/07 13:45:32 INFO:     127.0.0.1:40262 - "GET /api/3.0/mlflow/traces/batchGet?trace_ids=tr-e7b2ff4f8df06cf15fa99aab7ef1ebf3&trace_ids=tr-52394e2f4b2908811ba64145d24ffb1f&trace_ids=tr-e6431c178c11312aea740900a1b597d6&trace_ids=tr-1f3f88dea643756b75f4c5f0ed6fcd5a&trace_ids=tr-5cff1b1692681d41ba87a781d4b12979 HTTP/1.1" 200 OK
+2026/12/07 13:47:23 INFO:     127.0.0.1:45456 - "POST /api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/07 13:47:38 INFO:     127.0.0.1:37798 - "GET /api/2.0/mlflow/experiments/get-by-name?experiment_name=lec08-gate HTTP/1.1" 200 OK
+2026/12/07 13:47:38 INFO:     127.0.0.1:37798 - "POST /api/3.0/mlflow/traces/search HTTP/1.1" 200 OK
+2026/12/07 13:47:38 INFO:     127.0.0.1:37798 - "GET /api/3.0/mlflow/traces/batchGet?trace_ids=tr-3c7d85880112bccf3a7151a4d856a73b&trace_ids=tr-90389bba57b35764e1659eb57c1cf68b&trace_ids=tr-b10312b1ed62f3ca5ef4521dbe81a106&trace_ids=tr-7b7fb0f12abccdd0aa8643c07f68ddb5&trace_ids=tr-e7b2ff4f8df06cf15fa99aab7ef1ebf3&trace_ids=tr-52394e2f4b2908811ba64145d24ffb1f&trace_ids=tr-e6431c178c11312aea740900a1b597d6&trace_ids=tr-1f3f88dea643756b75f4c5f0ed6fcd5a&trace_ids=tr-5cff1b1692681d41ba87a781d4b12979&trace_ids=tr-fd6edb382df9e4016b8db767b21ffc81 HTTP/1.1" 200 OK
+2026/12/07 14:48:54 INFO:     Received SIGTERM, exiting.
+2026/12/07 14:48:54 INFO:     Terminated child process [1834137]
+2026/12/07 14:48:54 INFO:     Terminated child process [1834138]
+2026/12/07 14:48:54 INFO:     Terminated child process [1834139]
+2026/12/07 14:48:54 INFO:     Terminated child process [1834140]
+2026/12/07 14:48:54 INFO:     Waiting for child process [1834137]
+2026/12/07 14:48:54 INFO:     Shutting down
+2026/12/07 14:48:54 INFO:     Shutting down
+2026/12/07 14:48:54 INFO:     Shutting down
+2026/12/07 14:48:54 INFO:     Shutting down
+2026/12/07 14:48:54 INFO:     Waiting for application shutdown.
+2026/12/07 14:48:54 INFO:     Application shutdown complete.
+2026/12/07 14:48:54 INFO:     Finished server process [1834138]
+2026/12/07 14:48:54 INFO:     Waiting for application shutdown.
+2026/12/07 14:48:54 INFO:     Application shutdown complete.
+2026/12/07 14:48:54 INFO:     Finished server process [1834139]
+2026/12/07 14:48:54 INFO:     Waiting for application shutdown.
+2026/12/07 14:48:54 INFO:     Application shutdown complete.
+2026/12/07 14:48:54 INFO:     Finished server process [1834137]
+2026/12/07 14:48:54 INFO:     Waiting for application shutdown.
+2026/12/07 14:48:54 INFO:     Application shutdown complete.
+2026/12/07 14:48:54 INFO:     Finished server process [1834140]
+2026/12/07 14:48:54 INFO:     Waiting for child process [1834138]
+2026/12/07 14:48:54 INFO:     Waiting for child process [1834139]
+2026/12/07 14:48:54 INFO:     Waiting for child process [1834140]
+2026/12/07 14:48:54 INFO:     Stopping parent process [1834134]

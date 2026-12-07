@@ -1,0 +1,15 @@
+2026/12/07 13:45:32 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at /home/nako/matsuo/.venv/lib/python3.12/site-packages/mlflow/assistant/skills/mlflow-trace-instrumentation/SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+/tmp/mlflow_trace.py:7: FutureWarning: Parameter 'experiment_ids' is deprecated. Please use 'locations' instead.
+  traces = mlflow.search_traces(experiment_ids=[exp.experiment_id], max_results=5, return_type='list')
+traces: 5
+trace_id: tr-e7b2ff4f8df06cf15fa99aab7ef1ebf3
+--- spans ---
+span: Agent.run_sync
+span: Agent.run
+span: GoogleModel.request
+span: search_materials
+span: GoogleModel.request
+--- search_materials span の出力 ---
+  "lecture" を含む: False
+  "page" を含む: False
+  抜粋: "{\"results\": [{\"page_id\": \"lec03-main-p012\", \"document_id\": \"lec03-main\", \"lecture\": 3, \"document_title\": \"AIエージェント\", \"section\": \"Part 2 エージェントを組み立てる\", \"title\": \"ループ：ツールの結果を自動的にモデルに入力する\", \"page\": 12, \"content\": \"ループ：ツールの結果を自動的にモデルに入力する\\n出典）Willison「tools in a loop」（2025/9/18）、Yao et al.（2022）ReAct を基に作成。\\n©MATSUO-IWASAWA LAB, THE UNIVERSITY OF TOKYO\\nモデル\\n次の操作を書く\\
