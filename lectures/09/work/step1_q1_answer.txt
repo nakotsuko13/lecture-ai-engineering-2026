@@ -1,0 +1,8 @@
+イベント型の分布: {'start': 1, 'data-thread': 1, 'start-step': 1, 'tool-input-start': 2, 'tool-input-available': 2, 'tool-output-available': 2, 'text-start': 1, 'text-delta': 8, 'text-end': 1, 'source-document': 2, 'data-sequence': 1, 'finish-step': 1, 'finish': 1}
+--- 回答本文（text-delta の連結） ---
+「AIエンジニアリング実践講座」第7回の講義・演習資料によると、デプロイに使った IaC ツールは **Terraform**（`terraform plan` / `terraform apply` など）です。
+
+また、`plan`（変更計画）で確認すべきだったこととして、以下のような点が挙げられています。
+
+* **意図しない削除や変更がないか**（例：画面の文言を変更しただけなのに、データ保存先が置換されるような意図しない変更・削除が含まれていないか）
+* **対象環境・差分・データへの影響**（意図した変更と一致しているか、予期せぬ影響がないかを適用前に確認する）

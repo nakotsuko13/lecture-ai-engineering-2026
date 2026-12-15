@@ -1,0 +1,38 @@
+data: {"type":"start","messageId":"9a444a0d-4160-4867-86c6-26ca4fcf5e39"}
+
+data: {"type":"data-thread","data":{"threadId":"9d0fc7be-9428-41bb-a96b-8e5d1950c938","requestToken":"680f5791-8491-43a6-bac8-d776beae5e58"}}
+
+data: {"type":"start-step"}
+
+data: {"type":"tool-input-start","toolCallId":"call_13900430571085214004","toolName":"keyword_search"}
+
+data: {"type":"tool-input-available","toolCallId":"call_13900430571085214004","toolName":"keyword_search","input":{"query":"Terraform 変更計画 確認 コマンド"}}
+
+data: {"type":"tool-output-available","toolCallId":"call_13900430571085214004","output":{"result":"[block_id:be88e2b1-9ece-471a-8b93-152e78bbaebf]\n[第7回 講義・演習資料]\nクイズ4：変更計画に、意図しない削除がある【解説】 - 選んだ理由と、実装で確認する点を結び付ける。 - 画面の文言だけ変えたいのに、planにデータ保存先の置換がある。 - 次の行動として、最も適切なのは？- A エージェントの提案なので、そのままapplyする - B 実行を止め、対象環境・差分・データへの影響を調べる - C 確認を省くオプションを加えて、先に進める - D stateを削除して、表示された差分を消す - 意図した変更と一致しない差分は、適用前に理由を確認する。意図した変更と一致しない差分は、適用前に理由を確認する。 - 実装演習：1点だけ変更し、差分を読んでから再デプロイする。 - 参考：HashiCorp，terraform plan／HashiCorp，Manage sensitive data［確認 2026－11－12］ - © Matsuo－Iwasawa Lab，The University of Tokyo - 86 - 4／5 安全に公開して変更する 理解を確かめる\n\n[block_id:6e65ab30-10e5-437b-9af6-0827b125b774]\n[第7回 講義・演習資料]\nクイズ4：変更計画に、意図しない削除がある - まず30秒で1つ選ぶ。 その後、理由を共有する。 - 画面の文言だけ変えたいのに、planにデータ保存先の置換がある。 - 次の行動として、最も適切なのは？- A エージェントの提案なので、そのままapplyする - B 実行を止め、対象環境・差分・データへの影響を調べる - C 確認を省くオプションを加えて、先に進める - D stateを削除して、表示された差分を消す - 考えるポイント：変更したい内容と、表示された差分は一致しているか。考えるポイント：変更したい内容と、表示された差分は一致しているか。 - 参考：HashiCorp，terraform plan／HashiCorp，Manage sensitive data［確認 2026－11－12］ - © Matsuo－Iwasawa Lab，The University of Tokyo - 85 - 4／5 安全に公開して変更する 理解を確かめる\n\n[block_id:4c7f3049-20f2-4a9d-a113-8ed2867ecb5d]\n[第7回 講義・演習資料]\nstateと変更計画：対応を記録し、差分を読む stateは、コード内の資源と実際のクラウド資源を結び付ける記録。- コードの定義 - コードの識別子 - aws s3 bucket.documents - state（対応の記録） - コードの名前と実物のIDの対応 - 取得した属性などを記録 - クラウドの実物 - S3バケットなど - APIで実際の状態を確認 **Figure: stateと変更計画ワークフロー** この表は、Terraformによるインフラ構成管理の典型的なワークフローフラ構成管理の典型的なワークフローを示している。左から順に、「01 terraform plan」ではコード・state・実物を照合し変更計画を作成、「02 差分を確認」では追加・変更・削除・置換の内容と環境への影響を読み取り、「03 terraform apply」では計画の内容を再確認し、変更を実物に反映、その内容をstateに記録する流れが記されている。 各ステップは青色で強調されている。各ステップは青色で強調されている。 stateでコードと実物の対応を管理し、その記録と実際の状態をもとに変更計画を作る。 stateは保存先と同時更新の防止方法を決める。 秘密が含まれる場合もあるため、安易に公開しない。 参考：HashiCorp，State•terraform plan•terraform apply•State locking［確認 2026－11－24］\n\n[block_id:cade2667-d375-4c0a-947f-ed52699d2a8f]\n[第7回 講義・演習資料]\nplanで変更内容を確認する S3バケットのタグを変える例で、反映する前に「対象・差分・削除の有無」を読む。 説明用の想定出力（抜粋・未実行） **Figure: S3バケットに対するタグ変更のTerraform plan出力** この図は、Terraformのplan出力例を示している。この図は、Terraformのplan出力例を示している。 aws_s3_bucket.documentsリソースがin-place（既存のまま）更新されること、tags属性のEnvironmentがdev、Purposeがlearningからdemoに変更されることが記載されている。 その他の属性は省略されている。その他の属性は省略されている。 Planの概要として、追加0件、変更1件、削除0件と出力されており、リソースの作成や削除は行われず、既存リソースのタグだけが変更される様子を示している。- ① 変更する対象 - documentsというS3バケット - 既存の資源をそのまま更新 - ② 変わる設定 - ～は更新、->は変更前と変更後 - Purpose: learning から demo - ③ 作成・変更・削除の数 - 作成0件・変更1件・削除0件 - 想定外の削除や置換はないか？ - plan＝変更計画の作成。plan＝変更計画の作成。 タグ＝資源に付ける属性情報。 state・applyの関係は次のページで確認する。 - planでは資源を変更しない。 内容が意図どおりか確かめてからapplyする。 - 参考：HashiCorp，terraform plan•Manage infrastructure／AWS provider［確認 2026－11－24］\n\n[block_id:c896ea65-8182-41fb-bf6c-7834f8ad5746]\n[第7回 講義・演習資料]\nTerraformとは：構成をコードで定義する 作りたい資源と設定を記述し、providerを通じてクラウドへ反映する。 **Figure: TerraformによるS3バケット定義コード例** 図はTerraformコードブロックで、aws_s3_bucketという型でdocumentsという名前のS3バケットを定義している。図はTerraformコードブロックで、aws_s3_bucketという型でdocumentsという名前のS3バケットを定義している。 bucket_prefix属性でバケット名の接頭辞を設定し、tags属性でEnvironment（dev）とPurpose（learning）というタグを追加している。 コードブロックは暗色背景で記載され、構成の記述例として示されている。コードブロックは暗色背景で記載され、構成の記述例として示されている。 - 型 - aws_s3_bucket：S3バケット - 名前 - documents：コード内の識別子 - 属性 - 名前の接頭辞・タグなど - resource＝作成・管理する資源の定義。 provider＝各クラウドを操作するための接続部品。provider＝各クラウドを操作するための接続部品。 - 「何を、どう設定したいか」を記述し、実行前に変更計画を確認する。"}}
+
+data: {"type":"text-start","id":"81abc111-c238-4cc2-a89f-194d3582e0f7"}
+
+data: {"type":"text-delta","id":"81abc111-c238-4cc2-a89f-194d3582e0f7","delta":"[第"}
+
+data: {"type":"text-delta","id":"81abc111-c238-4cc2-a89f-194d3582e0f7","delta":"7回 講義・演習資料]によると、Terraformで変更計画を確認"}
+
+data: {"type":"text-delta","id":"81abc111-c238-4cc2-a89f-194d3582e0f7","delta":"するコマンドは `terraform plan` です。\n\nこのコマンドを実行することで、コード、state（状態の記録）、実際の"}
+
+data: {"type":"text-delta","id":"81abc111-c238-4cc2-a89f-194d3582e0f7","delta":"クラウド資源を照合し、追加・変更・削除などの差分を確認することができます。"}
+
+data: {"type":"text-end","id":"81abc111-c238-4cc2-a89f-194d3582e0f7"}
+
+data: {"type":"source-document","sourceType":"material","mediaType":"application/pdf","title":"第7回 講義・演習資料","excerpt":"クイズ4：変更計画に、意図しない削除がある【解説】 - 選んだ理由と、実装で確認する点を結び付ける。 - 画面の文言だけ変えたいのに、planにデータ保存先の置換がある。 - 次の行動として、最も適切なのは？- A エージェントの提案なので、そのままapplyする - B 実行を止め、対象環境・差分・データへの影響を調べる - C 確認を省くオプションを加えて、先に進める - D stateを削除して、表示された差分を消す - 意図した変更と一致しない差分は、適用前に理由を確認する。意図した変更と一致しない差分は、適用前に理由を確認する。 - 実装演習：1点だけ変更し、差分を読んでから再デプロイする。 - 参考：HashiCorp，terraform plan／HashiCorp，Manage sensitive data［確認 2026－11－12］ - © Matsuo－Iwasawa Lab，The University of Tokyo - 86 - 4／5 安全に公開して変更する 理解を確かめる","materialId":"c036439b-fb06-4248-897c-c83630cf61f5","documentType":"file","externalUrl":null,"pageNumber":86}
+
+data: {"type":"source-document","sourceType":"material","mediaType":"application/pdf","title":"第7回 講義・演習資料","excerpt":"stateと変更計画：対応を記録し、差分を読む stateは、コード内の資源と実際のクラウド資源を結び付ける記録。- コードの定義 - コードの識別子 - aws s3 bucket.documents - state（対応の記録） - コードの名前と実物のIDの対応 - 取得した属性などを記録 - クラウドの実物 - S3バケットなど - APIで実際の状態を確認 **Figure: stateと変更計画ワークフロー** この表は、Terraformによるインフラ構成管理の典型的なワークフローフラ構成管理の典型的なワークフローを示している。左から順に、「01 terraform plan」ではコード・state・実物を照合し変更計画を作成、「02 差分を確認」では追加・変更・削除・置換の内容と環境への影響を読み取り、「03 terraform apply」では計画の内容を再確認し、変更を実物に反映、その内容をstateに記録する流れが記されている。 各ステップは青色で強調されている。各ステップは青色で強調されている。 stateでコードと実物の対応を管理し、その記録と実際の状態をもとに変更計画を作る。 stateは保存先と同時更新の防止方法を決める。 秘密が含まれる場合もあるため、安易に公開しない。 参考：HashiCorp，State•terraform plan•terraform apply•State locking［確認 2026－11－24］","materialId":"c036439b-fb06-4248-897c-c83630cf61f5","documentType":"file","externalUrl":null,"pageNumber":76}
+
+data: {"type":"source-document","sourceType":"material","mediaType":"application/pdf","title":"第7回 講義・演習資料","excerpt":"planで変更内容を確認する S3バケットのタグを変える例で、反映する前に「対象・差分・削除の有無」を読む。 説明用の想定出力（抜粋・未実行） **Figure: S3バケットに対するタグ変更のTerraform plan出力** この図は、Terraformのplan出力例を示している。この図は、Terraformのplan出力例を示している。 aws_s3_bucket.documentsリソースがin-place（既存のまま）更新されること、tags属性のEnvironmentがdev、Purposeがlearningからdemoに変更されることが記載されている。 その他の属性は省略されている。その他の属性は省略されている。 Planの概要として、追加0件、変更1件、削除0件と出力されており、リソースの作成や削除は行われず、既存リソースのタグだけが変更される様子を示している。- ① 変更する対象 - documentsというS3バケット - 既存の資源をそのまま更新 - ② 変わる設定 - ～は更新、->は変更前と変更後 - Purpose: learning から demo - ③ 作成・変更・削除の数 - 作成0件・変更1件・削除0件 - 想定外の削除や置換はないか？ - plan＝変更計画の作成。plan＝変更計画の作成。 タグ＝資源に付ける属性情報。 state・applyの関係は次のページで確認する。 - planでは資源を変更しない。 内容が意図どおりか確かめてからapplyする。 - 参考：HashiCorp，terraform plan•Manage infrastructure／AWS provider［確認 2026－11－24］","materialId":"c036439b-fb06-4248-897c-c83630cf61f5","documentType":"file","externalUrl":null,"pageNumber":75}
+
+data: {"type":"data-sequence","data":{"sequenceId":"7ae53d28-f119-49c9-a7ac-2cc9acfdf34a","parentSequenceId":null,"siblingIndex":0,"siblingCount":1,"siblingIds":["7ae53d28-f119-49c9-a7ac-2cc9acfdf34a"]}}
+
+data: {"type":"finish-step"}
+
+data: {"type":"finish","reason":"stop"}
+
+data: [DONE]
+

@@ -1,0 +1,5 @@
+講義資料（例：第8回 演習資料など）によると、プルリクエスト（PR）を出すときの base repository は**「自分の fork」**にします。
+
+PR を作成する際は、`base repository` が自分の fork になっていることを必ず確認するようにしましょう。
+<<<SSE_END>>>
+send_exit=0

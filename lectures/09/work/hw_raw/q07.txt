@@ -1,0 +1,36 @@
+data: {"type":"start","messageId":"d4f8b0a7-57ba-4df4-9e91-f066443ea289"}
+
+data: {"type":"data-thread","data":{"threadId":"fda09f3d-2ec9-461c-bbd2-a9a0d2d1fede","requestToken":"9d0f30e1-33e6-4db7-b2a1-5de293671cd5"}}
+
+data: {"type":"start-step"}
+
+data: {"type":"tool-input-start","toolCallId":"call_3629305755354734399","toolName":"keyword_search"}
+
+data: {"type":"tool-input-available","toolCallId":"call_3629305755354734399","toolName":"keyword_search","input":{"query":"MCP"}}
+
+data: {"type":"tool-output-available","toolCallId":"call_3629305755354734399","output":{"result":"[block_id:9e4c1e46-41ff-4ae8-a9ce-b4c8f9e142f1]\n[第8回_講義資料]\nトレースの形式は、OpenTelemetry の規約にそろいつつある 生成AI向けの規約（gen ai.*）は、まだ Development。 名前が変わることがある **Figure: 生成AI向け OpenTelemetry規約一覧表** 表は生成AI向けトレースにおけるOpenTelemetry規約の主要要素をまとめている。左列は対象（モデルの呼び出し、エージェント、メトリクス、MCP）、中央列は規約で決めていること（例えばどのモデルをどの操作で呼んだか、エージェントの実行や計画の分離、トークン数や処理時間の記録）、右列は属性名の例（gen ai.operation.name、gen ai.provider.name、gen ai.request.model、gen ai.agent.name、gen ai.usage.input tokens、gen ai.server.request.duration、gen ai.server.time to first token、gen ai.usage.input tokens、gen ai.server.request.duration、gen ai.server.time to first token）。MCPについては別文書で定義される。 表下部には規約に従えばツールを変えてもトレースが読め、MLflowとも互換性があり、Development期は名称変更があるため規約版も記録する旨が記載されている。 規約に沿って残しておけば、道具を替えてもトレースを読める。 MLflow のトレースも OpenTelemetry と互換。と互換。 Development のうちは名前が変わるので、使った規約の版も記録する - 出典：OpenTelemetry「semantic-conventions-genai」リポジトリ（GenAI spans・agent spans・metrics）情報確認日 2026-11-28 - AIエンジニアリング実践講座2026 第8回 MLOps とライフサイクル管理 - © Matsuo-Iwasawa Lab, The University of Tokyo\n\n[block_id:505e1d92-ede4-4502-ae80-51a1d1257472]\n[第8回 講義資料_予習用]\nトレースの形式は、OpenTelemetry の規約にそろいつつある 生成AI向けの規約（gen ai.*）は、まだ Development。 名前が変わることがある **Figure: 生成AI向けOpenTelemetry規約の概要表** 表は生成AI向けのOpenTelemetry規約に関する概要を示している。 左から『対象』『規約で決めていること』『属性・名前の例』の列で構成されている。左から『対象』『規約で決めていること』『属性・名前の例』の列で構成されている。 『モデルの呼び出し』では、どの提供元・モデル・操作で呼んだかを記録し、属性名例としてgen ai.operation.name、gen ai.provider.name、gen ai.request.modelがある。ai.request.modelがある。 『エージェント』では、エージェントの実行（invoke agent）と計画（plan）を分けて記録し、使ったトークン数も記録する。 属性例としてgen ai.agent.name、gen ai.usage.input tokens。 『メトリクス』では、要求の処理にかかった時間や最初のトークンが返るまでの時間を測り、gen ai.server.request.duration、gen ai.server.time to first tokenが属性例。tokenが属性例。 『MCP』は呼び出し記録（別文書で定める）。 一番下の行には、規約に沿って記録すればツールを変えてもトレースを読めること、MLflowとの互換性、Development期は名称が変わる可能性があるので使った規約の版も記録することが記載されている。一番下の行には、規約に沿って記録すればツールを変えてもトレースを読めること、MLflowとの互換性、Development期は名称が変わる可能性があるので使った規約の版も記録することが記載されている。 - 規約に沿って残しておけば、道具を替えてもトレースを読める。 MLflow のトレースも OpenTelemetry と互換。と互換。 Development のうちは名前が変わるので、使った規約の版も記録する 出典：OpenTelemetry「semantic-conventions-genai」リポジトリ（GenAI spans・agent spans・metrics）情報確認日 2026-11-28 AIエンジニアリング実践講座2026 第8回 MLOps とライフサイクル管理 © Matsuo-Iwasawa Lab, The University of Tokyo 58\n\n[block_id:5f839e97-c627-4044-8ad3-f149aebf7ea0]\n[第7回 講義・演習資料]\nクラウドを安全に操作、管理するには？ - クラウドの操作方法はいくつかある。 - どのようにすれば継続的かつ安全に管理できるだろうか。 **Figure: クラウド管理手法の比較（GUI, CLI, IaC）** 三つのクラウド操作方法（管理画面、CLI・SDK・MCP、IaC）を三つのボックスで並列に示している。三つのクラウド操作方法（管理画面、CLI・SDK・MCP、IaC）を三つのボックスで並列に示している。 左から順に「01 管理画面」「02 CLI・SDK・MCP」「03 IaC」とナンバリングされており、各ブロックには特徴が記載されている。 管理画面は『画面で設定や状態を見る。 初めての操作を理解する。初めての操作を理解する。 』、CLI・SDK・MCPは『コマンドやコードで操作。 MCPでAIとツールをつなぐ。 』、IaCは『望む構成をコードに残し、変更の計画を比較する。 』と説明がある。 三方式の違いが視覚的に比較できる図となっている。 - 対象のアカウント・リージョン・権限を、どの入口でも確認する。対象のアカウント・リージョン・権限を、どの入口でも確認する。 - 継続的に変更するために、構成をコードに残し、変更内容を確かめてから反映する。 - IaC＝サーバーやDBなどの構成をコードで管理する方法。 - MCP（Model Context Protocol）＝AIと外部のツール・データをつなぐ共通規格。Protocol）＝AIと外部のツール・データをつなぐ共通規格。 - 参考：MCP公式／AWS MCP Server／HashiCorp Terraform［確認 2026－11－23］\n\n[block_id:d4f00c47-dcae-4974-9520-21745766a551]\n[第7回 文字起こし資料]\n開発環境をいじれる権限と商用環境いじれる権限を同じでやってましたっていうところで、AIはどっちも触れてよく区別わかんなくて消しちゃいましたみたいなことが起きるので、分けるっていうところはいろんなレイヤーで分けられますが、権限もちゃんと分けましょうというところになります。その上でクラウドを操作していくんですけども、そのところも操作の方法についても安全にどうやってやれるかって話を次していきます。 クラウドの操作方法なんですけど、いくつかあります。 管理画面とか、これからWebブラウザ上でポチポチやるという形が1番分かりやすいやつですね。次がCLIコマンド操作とか、SDK・MCP、AIが使ったりプログラムが使ったりっていうことができるもので、3つ目がIaC、これはInfrastructure as Codeというもので、コードベースでインフラを管理して変更していくという形で、いくつかありますが、ここで言いたいのは圧倒的にIaCでやることが安全で推奨ですという形です。Codeというもので、コードベースでインフラを管理して変更していくという形で、いくつかありますが、ここで言いたいのは圧倒的にIaCでやることが安全で推奨ですという形です。 Infrastructure as Code（IaCと呼ばれますが）、これは何かというと、インフラをコードとして管理して、共有再現するための方法ですと。Code（IaCと呼ばれますが）、これは何かというと、インフラをコードとして管理して、共有再現するための方法ですと。 コードで定義して、変更はコード差分で見てそれを確認した上であと`apply`してくというようなフローをすることで、インフラ自体も安全に運用することができるというのがIaCの思想でございますと。 なんで必要なのかと。\n\n[block_id:5796fd85-70cb-42f7-9ed1-61dc132d55bc]\n[第6回 宿題解説資料]\n第6回 宿題のまとめ 3 つのレベルは、MCP の同じ仕組みを、別の角度から確かめる課題でした。 - 1 基礎 - 使えるツールの一覧は、サーバーに問い合わせて決まります。使えるツールの一覧は、サーバーに問い合わせて決まります。 - サーバー側を変えるだけで、使えるツールが増えます - 2 実装 - ツールが返すメッセージは、そのままモデルに渡ります。ツールが返すメッセージは、そのままモデルに渡ります。 - 何が悪く、どう直せばよいかを書くと、モデルが次の行動を決められます - 3 発展 - コマンドで起動するか、URL で接続するかは、どのソフトウェアでも共通です。 - 同じ MCP サーバーを、別のソフトウェアからも使えます"}}
+
+data: {"type":"text-start","id":"2553b517-ce46-425a-bde7-243de0cd0fef"}
+
+data: {"type":"text-delta","id":"2553b517-ce46-425a-bde7-243de0cd0fef","delta":"「AI"}
+
+data: {"type":"text-delta","id":"2553b517-ce46-425a-bde7-243de0cd0fef","delta":"エンジニアリング実践講座2026」の講義資料によると、**MCP"}
+
+data: {"type":"text-delta","id":"2553b517-ce46-425a-bde7-243de0cd0fef","delta":"** は **Model Context Protocol** の略です。\n\nMCPとは、**AIと外部のツールやデータをつなぐための"}
+
+data: {"type":"text-delta","id":"2553b517-ce46-425a-bde7-243de0cd0fef","delta":"共通規格（プロトコル）** です。AIがさまざまな外部のツール、プログラム、データソースと連携して動作"}
+
+data: {"type":"text-delta","id":"2553b517-ce46-425a-bde7-243de0cd0fef","delta":"するための仕組みとして使用されます。"}
+
+data: {"type":"text-end","id":"2553b517-ce46-425a-bde7-243de0cd0fef"}
+
+data: {"type":"source-document","sourceType":"material","mediaType":"application/pdf","title":"第7回 講義・演習資料","excerpt":"クラウドを安全に操作、管理するには？ - クラウドの操作方法はいくつかある。 - どのようにすれば継続的かつ安全に管理できるだろうか。 **Figure: クラウド管理手法の比較（GUI, CLI, IaC）** 三つのクラウド操作方法（管理画面、CLI・SDK・MCP、IaC）を三つのボックスで並列に示している。三つのクラウド操作方法（管理画面、CLI・SDK・MCP、IaC）を三つのボックスで並列に示している。 左から順に「01 管理画面」「02 CLI・SDK・MCP」「03 IaC」とナンバリングされており、各ブロックには特徴が記載されている。 管理画面は『画面で設定や状態を見る。 初めての操作を理解する。初めての操作を理解する。 』、CLI・SDK・MCPは『コマンドやコードで操作。 MCPでAIとツールをつなぐ。 』、IaCは『望む構成をコードに残し、変更の計画を比較する。 』と説明がある。 三方式の違いが視覚的に比較できる図となっている。 - 対象のアカウント・リージョン・権限を、どの入口でも確認する。対象のアカウント・リージョン・権限を、どの入口でも確認する。 - 継続的に変更するために、構成をコードに残し、変更内容を確かめてから反映する。 - IaC＝サーバーやDBなどの構成をコードで管理する方法。 - MCP（Model Context Protocol）＝AIと外部のツール・データをつなぐ共通規格。Protocol）＝AIと外部のツール・データをつなぐ共通規格。 - 参考：MCP公式／AWS MCP Server／HashiCorp Terraform［確認 2026－11－23］","materialId":"c036439b-fb06-4248-897c-c83630cf61f5","documentType":"file","externalUrl":null,"pageNumber":70}
+
+data: {"type":"data-sequence","data":{"sequenceId":"ea83b211-a0e2-42a5-afd0-0c32d0edea14","parentSequenceId":null,"siblingIndex":0,"siblingCount":1,"siblingIds":["ea83b211-a0e2-42a5-afd0-0c32d0edea14"]}}
+
+data: {"type":"finish-step"}
+
+data: {"type":"finish","reason":"stop"}
+
+data: [DONE]
+

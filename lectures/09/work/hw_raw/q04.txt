@@ -1,0 +1,54 @@
+data: {"type":"start","messageId":"a1cca619-3652-4e10-83a7-cfbbe837dac7"}
+
+data: {"type":"data-thread","data":{"threadId":"6f53d15c-cfbf-40b7-bfb0-7bbc12d21c2a","requestToken":"a27eb2df-bc1c-430d-8191-ba033cff0c9a"}}
+
+data: {"type":"start-step"}
+
+data: {"type":"tool-input-start","toolCallId":"call_14367158742158202379","toolName":"vector_search"}
+
+data: {"type":"tool-input-available","toolCallId":"call_14367158742158202379","toolName":"vector_search","input":{"query":"LoRA QLoRA の違い"}}
+
+data: {"type":"tool-output-available","toolCallId":"call_14367158742158202379","output":{"result":"[block_id:148bbe02-2103-4e78-8a9f-d29a124b509d]\n[第二回演習講義資料_予習用]\nLoRA と QLoRA の違い どちらも基盤モデルの重みは固定し、追加した小さな行列（adapter）だけを学習する。 - 観点 - LoRA（今回） - QLoRA（基盤モデルを 4bit で保持） - 重みのメモリ - 大 - 小（16bit の約 1／4。1／4。 70 億パラメータで 16bit 約 14GB、4bit 約 3.5GB） - 基盤モデルの出力 - 元のまま - 量子化誤差で変わることがある - 学習の速さ - 基準 - 速くはならない。速くはならない。 遅くなることが多い - 依存ライブラリ - peft - peft＋bitsandbytes（CUDA 前提） $$ \\begin{tabular}[t]{|l|l|l|} \\hline 観点 & LoRA（今回） & QLoRA（基盤モデルを 4bit で保持） \\\\ \\hline 重みのメモリ & 大 & 小（16bit の約 1／4。1／4。 70 億パラメータで 16bit 約 14GB、4bit 約 3． 5GB） \\\\ \\hline 基盤モデルの出力 & 元のまま & 量子化誤差で変わることがある \\\\ \\hline 学習の速さ & 基準 & 速くはならない。速くはならない。 遅くなることが多い \\\\ \\hline 依存ライブラリ & peft & peft＋bitsandbytes（CUDA 前提） \\\\ \\hline \\end{tabular} $$ QLoRA でも adapter は量子化しない。 前後比較は同じ量子化条件で行い、adapter は基盤モデルのID・revision・量子化設定と一緒に記録する。は基盤モデルのID・revision・量子化設定と一緒に記録する。 モデルが GPU に載るなら LoRA、載らないなら QLoRA か、より小さいモデル ©MATSUO-IWASAWA LAB, THE UNIVERSITY OF TOKYO\n\n[block_id:bc54b405-2761-4909-9d34-c27dd0e47d2c]\n[第二回演習講義資料]\nLoRA と QLoRA の違い どちらも基盤モデルの重みは固定し、追加した小さな行列（adapter）だけを学習する。 - QLoRA でも adapter は量子化しない。は量子化しない。 前後比較は同じ量子化条件で行い、adapter は基盤モデルの ID・revision・量子化設定と一緒に記録する **Figure: LoRAとQLoRAの特徴比較表** LoRAとQLoRAの違いを比較した表。 観点として重みのメモリ、基盤モデルの出力、学習の速さ、依存ライブラリがある。観点として重みのメモリ、基盤モデルの出力、学習の速さ、依存ライブラリがある。 LoRAは重みのメモリが大きいが、QLoRAは16bitの約1/4のメモリ（例：70億パラメータで16bitは約14GB、4bitは約3.5GB）と小さい。LoRAは重みのメモリが大きいが、QLoRAは16bitの約1/4のメモリ（例：70億パラメータで16bitは約14GB、4bitは約3.5GB）と小さい。 基盤モデルの出力はLoRAは元のままだが、QLoRAは量子化誤差で変わることがある。 学習の速さはLoRAが基準、QLoRAは速くはならず、遅くなることが多い。学習の速さはLoRAが基準、QLoRAは速くはならず、遅くなることが多い。 依存ライブラリはLoRAがpeft、QLoRAがpeft＋bitsandbytes（CUDA前提）となっている。 モデルが GPU に載るなら LoRA、載らないなら QLoRA か、より小さいモデル ©MATSUO－IWASAWA LAB，THE UNIVERSITY OF TOKYO\n\n[block_id:510e3608-d07e-4918-90ee-4d038d361305]\n[第二回演習講義資料]\nLoRA と QLoRA の違い どちらも基盤モデルの重みは固定し、追加した小さな行列（adapter）だけを学習する。 **Figure: LoRAとQLoRAの比較表** LoRAとQLoRAの特徴を比較する表。 重みのメモリ消費、基盤モデル出力、学習速度、依存ライブラリの違いを列ごとに示している。重みのメモリ消費、基盤モデル出力、学習速度、依存ライブラリの違いを列ごとに示している。 LoRAは基盤モデルをそのまま保持し、QLoRAは4bitで量子化保存することでメモリ効率が良いが、量子化誤差の影響が出る場合がある。 QLoRAは追加のライブラリ（bitsandbytes）とCUDAが必要になる。QLoRAは追加のライブラリ（bitsandbytes）とCUDAが必要になる。 - QLoRAでもadapterは量子化しない。 前後比較は同じ量子化条件で行い、adapterは基盤モデルのID・revision・量子化設定と一緒に記録する モデルがGPUに載るならLoRA、載らないならQLoRAか、より小さいモデル ©MATSUO-IWASAWA LAB，THE UNIVERSITY OF TOKYO\n\n[block_id:bc54b405-2761-4909-9d34-c27dd0e47d2c]\n[第二回演習講義資料]\nLoRA と QLoRA の違い どちらも基盤モデルの重みは固定し、追加した小さな行列（adapter）だけを学習する。 - QLoRA でも adapter は量子化しない。は量子化しない。 前後比較は同じ量子化条件で行い、adapter は基盤モデルの ID・revision・量子化設定と一緒に記録する **Figure: LoRAとQLoRAの特徴比較表** LoRAとQLoRAの違いを比較した表。 観点として重みのメモリ、基盤モデルの出力、学習の速さ、依存ライブラリがある。観点として重みのメモリ、基盤モデルの出力、学習の速さ、依存ライブラリがある。 LoRAは重みのメモリが大きいが、QLoRAは16bitの約1/4のメモリ（例：70億パラメータで16bitは約14GB、4bitは約3.5GB）と小さい。LoRAは重みのメモリが大きいが、QLoRAは16bitの約1/4のメモリ（例：70億パラメータで16bitは約14GB、4bitは約3.5GB）と小さい。 基盤モデルの出力はLoRAは元のままだが、QLoRAは量子化誤差で変わることがある。 学習の速さはLoRAが基準、QLoRAは速くはならず、遅くなることが多い。学習の速さはLoRAが基準、QLoRAは速くはならず、遅くなることが多い。 依存ライブラリはLoRAがpeft、QLoRAがpeft＋bitsandbytes（CUDA前提）となっている。 モデルが GPU に載るなら LoRA、載らないなら QLoRA か、より小さいモデル ©MATSUO－IWASAWA LAB，THE UNIVERSITY OF TOKYO\n\n[block_id:510e3608-d07e-4918-90ee-4d038d361305]\n[第二回演習講義資料]\nLoRA と QLoRA の違い どちらも基盤モデルの重みは固定し、追加した小さな行列（adapter）だけを学習する。 **Figure: LoRAとQLoRAの比較表** LoRAとQLoRAの特徴を比較する表。 重みのメモリ消費、基盤モデル出力、学習速度、依存ライブラリの違いを列ごとに示している。重みのメモリ消費、基盤モデル出力、学習速度、依存ライブラリの違いを列ごとに示している。 LoRAは基盤モデルをそのまま保持し、QLoRAは4bitで量子化保存することでメモリ効率が良いが、量子化誤差の影響が出る場合がある。 QLoRAは追加のライブラリ（bitsandbytes）とCUDAが必要になる。QLoRAは追加のライブラリ（bitsandbytes）とCUDAが必要になる。 - QLoRAでもadapterは量子化しない。 前後比較は同じ量子化条件で行い、adapterは基盤モデルのID・revision・量子化設定と一緒に記録する モデルがGPUに載るならLoRA、載らないならQLoRAか、より小さいモデル ©MATSUO-IWASAWA LAB，THE UNIVERSITY OF TOKYO"}}
+
+data: {"type":"text-start","id":"db4f0e6e-c200-4b17-9871-8302525005d4"}
+
+data: {"type":"text-delta","id":"db4f0e6e-c200-4b17-9871-8302525005d4","delta":"講"}
+
+data: {"type":"text-delta","id":"db4f0e6e-c200-4b17-9871-8302525005d4","delta":"義資料（第二回演習講義資料）によると、LoRAと"}
+
+data: {"type":"text-delta","id":"db4f0e6e-c200-4b17-9871-8302525005d4","delta":"QLoRAはいずれも「基盤モデルの重みは固定し、追加した小さな行列（adapter）だけを学習する」という点"}
+
+data: {"type":"text-delta","id":"db4f0e6e-c200-4b17-9871-8302525005d4","delta":"では共通していますが、いくつかの違いがあります。\n\n主な違いは以下の通りです：\n\n1. **重みのメモリ**\n   -"}
+
+data: {"type":"text-delta","id":"db4f0e6e-c200-4b17-9871-8302525005d4","delta":" **LoRA**: 重みのメモリは大きい。\n   - **QLoRA**: 基盤モデルを 4bit で"}
+
+data: {"type":"text-delta","id":"db4f0e6e-c200-4b17-9871-8302525005d4","delta":"保持するため、メモリが小さい（16bitの約 1/4。例：70億パラメータの場合"}
+
+data: {"type":"text-delta","id":"db4f0e6e-c200-4b17-9871-8302525005d4","delta":"、16bitで約 14GB のところ、4bitでは約 3.5GB）。なお"}
+
+data: {"type":"text-delta","id":"db4f0e6e-c200-4b17-9871-8302525005d4","delta":"、**どちらの手法でも追加した adapter は量子化されません**。\n\n2. **基盤モデルの出力**\n   - **Lo"}
+
+data: {"type":"text-delta","id":"db4f0e6e-c200-4b17-9871-8302525005d4","delta":"RA**: 元のまま。\n   - **QLoRA**: 量子化誤差によって出力が変わることがある。\n\n3. **学習"}
+
+data: {"type":"text-delta","id":"db4f0e6e-c200-4b17-9871-8302525005d4","delta":"の速さ**\n   - **LoRA**: 標準的。\n   - **QLoRA**: 速くはなら"}
+
+data: {"type":"text-delta","id":"db4f0e6e-c200-4b17-9871-8302525005d4","delta":"ず、遅くなることが多い。\n\n4. **依存ライブラリ**\n   - **LoRA**: `peft`\n"}
+
+data: {"type":"text-delta","id":"db4f0e6e-c200-4b17-9871-8302525005d4","delta":"   - **QLoRA**: `peft` ＋ `bitsandbytes`（CUDA前提）\n\n**選び方の目安"}
+
+data: {"type":"text-delta","id":"db4f0e6e-c200-4b17-9871-8302525005d4","delta":"：**\nモデルがそのまま GPU に載る場合は LoRA を用い、載らない場合は QLoRA（またはより小さい"}
+
+data: {"type":"text-delta","id":"db4f0e6e-c200-4b17-9871-8302525005d4","delta":"モデル）を検討します。"}
+
+data: {"type":"text-end","id":"db4f0e6e-c200-4b17-9871-8302525005d4"}
+
+data: {"type":"source-document","sourceType":"material","mediaType":"application/pdf","title":"第二回演習講義資料_予習用","excerpt":"LoRA と QLoRA の違い どちらも基盤モデルの重みは固定し、追加した小さな行列（adapter）だけを学習する。 - 観点 - LoRA（今回） - QLoRA（基盤モデルを 4bit で保持） - 重みのメモリ - 大 - 小（16bit の約 1／4。1／4。 70 億パラメータで 16bit 約 14GB、4bit 約 3.5GB） - 基盤モデルの出力 - 元のまま - 量子化誤差で変わることがある - 学習の速さ - 基準 - 速くはならない。速くはならない。 遅くなることが多い - 依存ライブラリ - peft - peft＋bitsandbytes（CUDA 前提） $$ \\begin{tabular}[t]{|l|l|l|} \\hline 観点 & LoRA（今回） & QLoRA（基盤モデルを 4bit で保持） \\\\ \\hline 重みのメモリ & 大 & 小（16bit の約 1／4。1／4。 70 億パラメータで 16bit 約 14GB、4bit 約 3． 5GB） \\\\ \\hline 基盤モデルの出力 & 元のまま & 量子化誤差で変わることがある \\\\ \\hline 学習の速さ & 基準 & 速くはならない。速くはならない。 遅くなることが多い \\\\ \\hline 依存ライブラリ & peft & peft＋bitsandbytes（CUDA 前提） \\\\ \\hline \\end{tabular} $$ QLoRA でも adapter は量子化しない。 前後比較は同じ量子化条件で行い、adapter は基盤モデルのID・revision・量子化設定と一緒に記録する。は基盤モデルのID・revision・量子化設定と一緒に記録する。 モデルが GPU に載るなら LoRA、載らないなら QLoRA か、より小さいモデル ©MATSUO-IWASAWA LAB, THE UNIVERSITY OF TOKYO","materialId":"62c59796-7716-473d-a94e-2dc36cf63c5c","documentType":"file","externalUrl":null,"pageNumber":13}
+
+data: {"type":"data-sequence","data":{"sequenceId":"df2af863-2527-483e-8326-f834101ae0d0","parentSequenceId":null,"siblingIndex":0,"siblingCount":1,"siblingIds":["df2af863-2527-483e-8326-f834101ae0d0"]}}
+
+data: {"type":"finish-step"}
+
+data: {"type":"finish","reason":"stop"}
+
+data: [DONE]
+
