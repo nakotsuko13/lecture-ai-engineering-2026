@@ -1,0 +1,42 @@
+data: {"type":"start","messageId":"2286d414-8f2b-4098-8e31-4d2ecf7c00eb"}
+
+data: {"type":"data-thread","data":{"threadId":"07ae5f2e-6938-4883-9ddd-fc3046180c40","requestToken":"1604f7cf-096a-4d61-af8d-91ddff96bb67"}}
+
+data: {"type":"start-step"}
+
+data: {"type":"tool-input-start","toolCallId":"call_12953313693992530437","toolName":"keyword_search"}
+
+data: {"type":"tool-input-available","toolCallId":"call_12953313693992530437","toolName":"keyword_search","input":{"query":"宿題 締切"}}
+
+data: {"type":"tool-output-available","toolCallId":"call_12953313693992530437","output":{"result":"[block_id:12473347-0ff7-4144-a936-3d7ae37e0e71]\n[第8回　宿題]\n宿題の提出 演習と同じ lectures/08/answer.md の「宿題」欄に書き、同じ lec08 ブランチに push します。します。 **Figure: answer.md の書き方・提出条件** 左側の青枠には、answer.md の「宿題」に記載する項目として『取り組んだレベル（基礎／実装／発展）』『やったこと』『結果』『気づき・疑問』が列挙されている。右側の白枠には提出条件として『締切：原則として講義日から1週間です』『完了：どれか1つのレベルで完了です』『AIツール：使ってかまいません 自分で確かめたことを書いてください』と書かれている。 全体が緑枠で囲まれている。 ©MATSUO-IWASAWA LAB，THE UNIVERSITY OF TOKYO\n\n[block_id:11e73a3e-f2fc-4b5d-8dd3-2ae34224edeb]\n[第8回_演習資料]\n宿題の提出 演習と同じ lectures/08/answer.md の「宿題」欄に書き、同じ lec08 ブランチに push します。します。 **Figure: 宿題記述と提出に関する詳細** 左側には『answer.md の「宿題」に書くこと』として、取り組んだレベル（基礎／実装／発展）、やったこと、結果、気づき・疑問の項目が箇条書きで示されている。右側には『締切：原則として講義日から１週間です』『完了：どれか１つのレベルで完了です』『AIツール：使ってかまいません 自分で確かめたことを書いてください』といった提出や完了の条件、AIツール使用の注意点が説明されている。 全体は二つの領域に分かれ、枠線で強調されている。全体は二つの領域に分かれ、枠線で強調されている。 ©MATSUO-IWASAWA LAB, THE UNIVERSITY OF TOKYO\n\n[block_id:efbec3f6-1f0d-43cc-b0d1-07369bb1b492]\n[第6回　宿題]\n宿題の提出 演習と同じ lectures/06/answer.md の「宿題」欄に書いて提出します。の「宿題」欄に書いて提出します。 answer.md の「宿題」に書くこと - ・取り組んだレベル（基礎／実装／発展） - ・やったこと - ・結果 - ・気づき・疑問 締切：原則として講義日から1週間です 完了：どれか 1 つのレベルで完了です - AIツール：使ってかまいません。AIツール：使ってかまいません。 自分で確かめたことを - 書いてください\n\n[block_id:40ec8ef3-23e4-4872-8d46-b9327af71e18]\n[第6回 演習講義資料‗予習用]\n宿題の提出 演習と同じ lectures/06/answer.md の「宿題」欄に書いて提出します。の「宿題」欄に書いて提出します。 answer.md の「宿題」に書くこと - ・取り組んだレベル（基礎／実装／発展） - ・やったこと - ・結果 - ・気づき・疑問 締切：原則として講義日から1週間です 完了：どれか１つのレベルで完了です - AIツール：使ってかまいません。AIツール：使ってかまいません。 自分で確かめたことを - 書いてください\n\n[block_id:41aacccd-cb19-4567-8e44-59b56da4b822]\n[第6回 演習講義資料]\n宿題の提出 演習と同じ lectures/06/answer.md の「宿題」欄に書いて提出します。の「宿題」欄に書いて提出します。 answer.md の「宿題」に書くこと - 取り組んだレベル（基礎／実装／発展） - やったこと - 結果 - 気づき・疑問 締切：原則として講義日から1週間です 完了：どれか 1 つのレベルで完了です - AI ツール：使ってかまいません。ツール：使ってかまいません。 自分で確かめたことを - 書いてください"}}
+
+data: {"type":"text-start","id":"48b421e2-5a72-4ef1-aa62-ed2d5bb2c389"}
+
+data: {"type":"text-delta","id":"48b421e2-5a72-4ef1-aa62-ed2d5bb2c389","delta":"松尾"}
+
+data: {"type":"text-delta","id":"48b421e2-5a72-4ef1-aa62-ed2d5bb2c389","delta":"・岩澤ラボ等の講義資料によると、宿題の締切は**"}
+
+data: {"type":"text-delta","id":"48b421e2-5a72-4ef1-aa62-ed2d5bb2c389","delta":"「原則として講義日から1週間」**となっています。\n\n具体的な日時については、各回の講義や演習資料"}
+
+data: {"type":"text-delta","id":"48b421e2-5a72-4ef1-aa62-ed2d5bb2c389","delta":"（`answer.md` の記述など）も併せてご確認ください。"}
+
+data: {"type":"text-end","id":"48b421e2-5a72-4ef1-aa62-ed2d5bb2c389"}
+
+data: {"type":"source-document","sourceType":"material","mediaType":"application/pdf","title":"第8回　宿題","excerpt":"宿題の提出 演習と同じ lectures/08/answer.md の「宿題」欄に書き、同じ lec08 ブランチに push します。します。 **Figure: answer.md の書き方・提出条件** 左側の青枠には、answer.md の「宿題」に記載する項目として『取り組んだレベル（基礎／実装／発展）』『やったこと』『結果』『気づき・疑問』が列挙されている。右側の白枠には提出条件として『締切：原則として講義日から1週間です』『完了：どれか1つのレベルで完了です』『AIツール：使ってかまいません 自分で確かめたことを書いてください』と書かれている。 全体が緑枠で囲まれている。 ©MATSUO-IWASAWA LAB，THE UNIVERSITY OF TOKYO","materialId":"9273f4d4-96fa-439d-bbf9-d9f6518e9f23","documentType":"file","externalUrl":null,"pageNumber":7}
+
+data: {"type":"source-document","sourceType":"material","mediaType":"application/pdf","title":"第8回_演習資料","excerpt":"宿題の提出 演習と同じ lectures/08/answer.md の「宿題」欄に書き、同じ lec08 ブランチに push します。します。 **Figure: 宿題記述と提出に関する詳細** 左側には『answer.md の「宿題」に書くこと』として、取り組んだレベル（基礎／実装／発展）、やったこと、結果、気づき・疑問の項目が箇条書きで示されている。右側には『締切：原則として講義日から１週間です』『完了：どれか１つのレベルで完了です』『AIツール：使ってかまいません 自分で確かめたことを書いてください』といった提出や完了の条件、AIツール使用の注意点が説明されている。 全体は二つの領域に分かれ、枠線で強調されている。全体は二つの領域に分かれ、枠線で強調されている。 ©MATSUO-IWASAWA LAB, THE UNIVERSITY OF TOKYO","materialId":"0da2f244-34d9-43a0-a5fc-a3be2f984294","documentType":"file","externalUrl":null,"pageNumber":23}
+
+data: {"type":"source-document","sourceType":"material","mediaType":"application/pdf","title":"第6回　宿題","excerpt":"宿題の提出 演習と同じ lectures/06/answer.md の「宿題」欄に書いて提出します。の「宿題」欄に書いて提出します。 answer.md の「宿題」に書くこと - ・取り組んだレベル（基礎／実装／発展） - ・やったこと - ・結果 - ・気づき・疑問 締切：原則として講義日から1週間です 完了：どれか 1 つのレベルで完了です - AIツール：使ってかまいません。AIツール：使ってかまいません。 自分で確かめたことを - 書いてください","materialId":"92bdc3e4-a815-4d4c-a24a-b8623fc98490","documentType":"file","externalUrl":null,"pageNumber":5}
+
+data: {"type":"source-document","sourceType":"material","mediaType":"application/pdf","title":"第6回 演習講義資料‗予習用","excerpt":"宿題の提出 演習と同じ lectures/06/answer.md の「宿題」欄に書いて提出します。の「宿題」欄に書いて提出します。 answer.md の「宿題」に書くこと - ・取り組んだレベル（基礎／実装／発展） - ・やったこと - ・結果 - ・気づき・疑問 締切：原則として講義日から1週間です 完了：どれか１つのレベルで完了です - AIツール：使ってかまいません。AIツール：使ってかまいません。 自分で確かめたことを - 書いてください","materialId":"450b466b-1626-48a7-86a9-84cdbae1c033","documentType":"file","externalUrl":null,"pageNumber":20}
+
+data: {"type":"source-document","sourceType":"material","mediaType":"application/pdf","title":"第6回 演習講義資料","excerpt":"宿題の提出 演習と同じ lectures/06/answer.md の「宿題」欄に書いて提出します。の「宿題」欄に書いて提出します。 answer.md の「宿題」に書くこと - 取り組んだレベル（基礎／実装／発展） - やったこと - 結果 - 気づき・疑問 締切：原則として講義日から1週間です 完了：どれか 1 つのレベルで完了です - AI ツール：使ってかまいません。ツール：使ってかまいません。 自分で確かめたことを - 書いてください","materialId":"afad08d2-b349-407d-8d66-d1e78e0e5550","documentType":"file","externalUrl":null,"pageNumber":22}
+
+data: {"type":"data-sequence","data":{"sequenceId":"3dcb6ff9-a217-407d-9a86-99b584163ca6","parentSequenceId":null,"siblingIndex":0,"siblingCount":1,"siblingIds":["3dcb6ff9-a217-407d-9a86-99b584163ca6"]}}
+
+data: {"type":"finish-step"}
+
+data: {"type":"finish","reason":"stop"}
+
+data: [DONE]
+

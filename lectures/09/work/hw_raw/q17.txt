@@ -1,0 +1,38 @@
+data: {"type":"start","messageId":"4bc9e31b-0c6b-4e38-bdac-008c26d945db"}
+
+data: {"type":"data-thread","data":{"threadId":"1f08de4c-9feb-4cd0-8012-2127a28f43e9","requestToken":"82c2b804-3b79-4ccc-b099-e36d97173f96"}}
+
+data: {"type":"start-step"}
+
+data: {"type":"tool-input-start","toolCallId":"call_3026196023871473608","toolName":"keyword_search"}
+
+data: {"type":"tool-input-available","toolCallId":"call_3026196023871473608","toolName":"keyword_search","input":{"query":"PR base repository 宿題 提出先"}}
+
+data: {"type":"tool-output-available","toolCallId":"call_3026196023871473608","output":{"result":"[block_id:f68e1d7e-d42b-45ba-8ffc-369f2db844ac]\n[第3回 演習講義資料]\nつまずきやすい点と注意 第2回の演習と宿題でつまずきやすい点を、もう一度確認する。- 1 再学習 - 設定を変えたら、ランタイム→セッションを再起動して上から実行する - 2 executed_training_myself - 自分で学習できなかったときはFalse にし、実行できた範囲をanswer.md に書く - 3 PR の向き - base repository が講座 repoになっていないか。repoになっていないか。 自分のfork の main に向ける - 4 ランタイム - 使い終わったら「ランタイムを接続解除して削除」。 GPU の無料枠を使い続けないため ©MATSUO-IWASAWA LAB, THE UNIVERSITY OF TOKYO\n\n[block_id:38734bd4-35d2-4e87-9461-b5d1af493e4b]\n[第二回演習講義資料]\nつまずきやすい点と注意 第1回の手順と宿題でつまずきやすい点を、もう一度確認する。 - 1 API キー: コード、answer.md、ログ、スクリーンショットに書かない。 漏れたら AI Studio で削除して作り直す - 2 PR の向き: base repository が講座 repo になっていないか。 自分の fork の main に向ける - 3 Codespaces: 使い終わったら停止する。使い終わったら停止する。 起動したままだと無料枠を消費し続ける - 4 レート制限: 上限に当たったら、待つか回数を減らす。 減らしたことは answer.md に書く 今日の Colab でも同じ。 使い終わったらランタイムを削除する ©MATSUO-IWASAWA LAB, THE UNIVERSITY OF TOKYO\n\n[block_id:a1e572ea-4377-4ac9-a222-29c4d7469aa4]\n[第二回演習講義資料]\nつまずきやすい点と注意 第1回の手順と宿題でつまずきやすい点を、もう一度確認する。 - 1 API キー - コード、answer.md、ログ、スクリーンショットに書かない。 漏れたら AI Studio で削除して作り直す - 2 PR の向き - base repository が講座 repoになっていないか。 自分の fork の main に向ける - 3 Codespaces - 使い終わったら停止する。使い終わったら停止する。 起動したままだと無料枠を消費し続ける - 4 レート制限 - 上限に当たったら、待つか回数を減らす。 減らしたことは answer.md に書く 今日の Colab でも同じ。 使い終わったらランタイムを削除する ©MATSUO-IWASAWA LAB, THE UNIVERSITY OF TOKYO\n\n[block_id:26209e3e-25a2-4005-a254-1d14b0df18ae]\n[第一回 宿題資料]\n宿題の提出とルール answer.md に書き、演習と同じ流れの PR で提出する。 どれか 1 つで完了。 - 1 自分の fork の作業ブランチで作業する。 実装・発展でコードを変えた場合は、そのコードもcommit - 2 lectures/01/answer.md に書く。 選んだレベル、やったこと、結果、使ったモデル - 3 commit・push して PR を出す。を出す。 base repository が自分の fork であることを確認 評価：どれか 1 つ以上は実施して下さい - AI ツール：使ってよい。 自分で確かめたことを書く - API キー：answer.md、コード、ログ、スクリーンショットに書かない うまくいかなかった結果や、差が出なかった結果も、そのまま書く ©MATSUO-IWASAWA LAB, THE UNIVERSITY OF TOKYO\n\n[block_id:6bff8ac6-dc9b-4de9-85c3-0f9ce1a68479]\n[第一回 　演習資料]\n宿題の提出とルール answer.md に書き、演習と同じ流れの PR で提出する。 どれか１つで完了。 - 1 自分の fork の作業ブランチで作業する。 実装・発展でコードを変えた場合は、そのコードも commit - 2 lectures/01/answer.md に書く。 選んだレベル、やったこと、結果、使ったモデル - 3 commit・push して PR を出す。を出す。 base repository が自分の fork であることを確認 評価：どれか１つ以上は実施して下さい - AIツール：使ってよい。 自分で確かめたことを書く - APIキー：answer.md、コード、ログ、スクリーンショットに書かない うまくいかなかった結果や、差が出なかった結果も、そのまま書く ©MATSUO-IWASAWA LAB, THE UNIVERSITY OF TOKYO"}}
+
+data: {"type":"text-start","id":"232d5227-b8d8-4dd7-b7df-6788b8877295"}
+
+data: {"type":"text-delta","id":"232d5227-b8d8-4dd7-b7df-6788b8877295","delta":"講"}
+
+data: {"type":"text-delta","id":"232d5227-b8d8-4dd7-b7df-6788b8877295","delta":"義資料（例：第3回 演習講義資料や第一回 "}
+
+data: {"type":"text-delta","id":"232d5227-b8d8-4dd7-b7df-6788b8877295","delta":"宿題資料など）によると、宿題を提出する際の Pull Request（PR）の base repository は、講座の"}
+
+data: {"type":"text-delta","id":"232d5227-b8d8-4dd7-b7df-6788b8877295","delta":"公式リポジトリではなく、**自分の fork したリポジトリ（自分の fork の main など）**に向ける必要があります。\n\n講座"}
+
+data: {"type":"text-delta","id":"232d5227-b8d8-4dd7-b7df-6788b8877295","delta":"リポジトリ（講座 repo）になっていないか、もう一度確認してみてくださいね。"}
+
+data: {"type":"text-end","id":"232d5227-b8d8-4dd7-b7df-6788b8877295"}
+
+data: {"type":"source-document","sourceType":"material","mediaType":"application/pdf","title":"第3回 演習講義資料","excerpt":"つまずきやすい点と注意 第2回の演習と宿題でつまずきやすい点を、もう一度確認する。- 1 再学習 - 設定を変えたら、ランタイム→セッションを再起動して上から実行する - 2 executed_training_myself - 自分で学習できなかったときはFalse にし、実行できた範囲をanswer.md に書く - 3 PR の向き - base repository が講座 repoになっていないか。repoになっていないか。 自分のfork の main に向ける - 4 ランタイム - 使い終わったら「ランタイムを接続解除して削除」。 GPU の無料枠を使い続けないため ©MATSUO-IWASAWA LAB, THE UNIVERSITY OF TOKYO","materialId":"64eb0251-1853-40e3-936d-44770197225d","documentType":"file","externalUrl":null,"pageNumber":8}
+
+data: {"type":"source-document","sourceType":"material","mediaType":"application/pdf","title":"第一回 宿題資料","excerpt":"宿題の提出とルール answer.md に書き、演習と同じ流れの PR で提出する。 どれか 1 つで完了。 - 1 自分の fork の作業ブランチで作業する。 実装・発展でコードを変えた場合は、そのコードもcommit - 2 lectures/01/answer.md に書く。 選んだレベル、やったこと、結果、使ったモデル - 3 commit・push して PR を出す。を出す。 base repository が自分の fork であることを確認 評価：どれか 1 つ以上は実施して下さい - AI ツール：使ってよい。 自分で確かめたことを書く - API キー：answer.md、コード、ログ、スクリーンショットに書かない うまくいかなかった結果や、差が出なかった結果も、そのまま書く ©MATSUO-IWASAWA LAB, THE UNIVERSITY OF TOKYO","materialId":"3503b520-f388-4c61-9b12-4cbf4be9758e","documentType":"file","externalUrl":null,"pageNumber":1}
+
+data: {"type":"data-sequence","data":{"sequenceId":"826254ec-b842-4db7-bb32-c63f3e8522c6","parentSequenceId":null,"siblingIndex":0,"siblingCount":1,"siblingIds":["826254ec-b842-4db7-bb32-c63f3e8522c6"]}}
+
+data: {"type":"finish-step"}
+
+data: {"type":"finish","reason":"stop"}
+
+data: [DONE]
+

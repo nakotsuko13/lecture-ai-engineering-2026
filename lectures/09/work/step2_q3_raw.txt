@@ -1,0 +1,36 @@
+data: {"type":"start","messageId":"845434fa-a1df-4710-813d-681edfbb274d"}
+
+data: {"type":"data-thread","data":{"threadId":"2d9ba915-f323-4ce2-b245-873018eee0df","requestToken":"dc5f6c8d-4941-4739-9d08-9b9ad3826bd8"}}
+
+data: {"type":"start-step"}
+
+data: {"type":"tool-input-start","toolCallId":"call_15274951637942805035","toolName":"keyword_search"}
+
+data: {"type":"tool-input-available","toolCallId":"call_15274951637942805035","toolName":"keyword_search","input":{"query":"レート制限 429"}}
+
+data: {"type":"tool-output-available","toolCallId":"call_15274951637942805035","output":{"result":"[block_id:e691c156-bf1f-4703-a696-35da116e10cc]\n[第3回 演習講義資料 予習用]\nうまくいかないとき エージェントは 1 つの質問で LLM を複数回呼ぶので、第1回より早くレート制限に達する。- 表示・状況 - レート制限に達しました（429） - モデルが混み合っています（503） - 環境変数 GEMINI_API_KEY が見つかりません - make_quiz が呼ばれない - lec03-start が見つからない - a branch named 'lec03' already exists - git pull で CONFLICT と出た - pytest が失敗する - 対処 - 1 分ほど待って再実行する - 少し待って再実行。少し待って再実行。 続くなら AIE_MODEL=gemini-3.1-flash-lite を付けて実行 - secret の Repository access に自分の fork があるか確認 → Codespaces を停止して再度開く - --list-tools で一覧にあるか確認。 無ければ登録漏れ、あれば docstring と INSTRUCTIONS を見直す - 手順 1 の git fetch ... tag lec03-start を実行したか確認する - lec03 はもう作ってある。はもう作ってある。 git switch lec03 で切り替える - git merge--abort で元に戻す（変更は消えない）→ 手順 1 の右の方法（lec03-start）で始める - エラーの最後の行を読む。 import の書き忘れ、関数名の打ち間違いが多い ©MATSUO-IWASAWA LAB, THE UNIVERSITY OF TOKYO\n\n[block_id:125d60f3-6c87-4833-8846-290c4e78cf3a]\n[第3回 演習講義資料]\nうまくいかないとき エージェントは1つの質問でLLMを複数回呼ぶので、第1回より早くレート制限に達する。- 表示・状況 - レート制限に達しました（429） - モデルが混み合っています（503） - 環境変数 GEMINI_API_KEY が見つかりません - make_quiz が呼ばれない - lec03-start が見つからない - a branch named 'lec03' already exists - git pull で CONFLICT と出た - pytest が失敗する - 対処 - 1分ほど待って再実行する - 少し待って再実行。少し待って再実行。 続くなら AIE_MODEL=gemini-3.1-flash-lite を付けて実行 - secret の Repository access に自分の fork があるか確認 → Codespaces を停止して再度開く - --list-tools で一覧にあるか確認。 無ければ登録漏れ、あれば docstring と INSTRUCTIONS を見直す - 手順1の git fetch … tag lec03-start を実行したか確認する - lec03 はもう作ってある。はもう作ってある。 git switch lec03 で切り替える - git merge --abort で元に戻す（変更は消えない）→ 手順1の右の方法（lec03-start）で始める - エラーの最後の行を読む。 import の書き忘れ、関数名の打ち間違いが多い ©MATSUO-IWASAWA LAB, THE UNIVERSITY OF TOKYO\n\n[block_id:7fceee30-2a6e-4e58-96ea-77b0958ee3c3]\n[第二回演習講義資料]\n発展の解説：応答時間・トークン数・レート制限 1回の値で決めず、複数回測って比べる。 トークン数は応答に含まれる。- 応答時間 - - time.perf_counter() で呼び出しの前後を測る - - 1回目は遅いことがあるので複数回測る - - 中央値で比べる - トークン数（usage_metadata） - - 入力 prompt_token_count - - 出力 candidates_token_count - - 思考 thoughts_token_count - - 合計 total_token_count - 思考の分は別に数えるので、入力＋出力が合計に合わないことがある - レート制限 -が合計に合わないことがある - レート制限 - - モデルごと・プロジェクトごとに、毎分・1日のリクエスト数などの上限 - - 超えると429エラー（例: 429 RESOURCE_EXHAUSTED）。待って再試行する - - 現在の上限はAI Studioで確認 講座での実測（参考）：gemini-3.5-flash-liteは毎分15・1日500、gemini-3.8-flashは毎分5・1日10～20前後。 上限は変わる。 $$ 10 \\sim 20 $$ ©MATSUO-IWASAWA LAB, THE UNIVERSITY OF TOKYO\n\n[block_id:1a36429b-07af-4b2d-a593-934f63711c49]\n[第二回演習講義資料]\n発展の解説：応答時間・トークン数・レート制限 1回の値で決めず、複数回測って比べる。 トークン数は応答に含まれる。- 応答時間 - ・time.perf_counter() で呼び出しの前後を測る - ・1回目は遅いことがあるので複数回測る - ・中央値で比べる - トークン数（usage_metadata） - ・入力 prompt_token_count - ・出力 candidates_token_count - ・思考 thoughts_token_count - ・合計 total_token_count - 思考の分は別に数えるので、入力＋出力が合計に合わないことがある - レート制限 - ・モデルわないことがある - レート制限 - ・モデルごと・プロジェクトごとに、毎分・1日のリクエスト数などの上限 - ・超えると 429 エラー（例：429 RESOURCE_EXHAUSTED）。待って再試行する - ・現在の上限は AI Studio で確認 講座での実測（参考）：gemini-3.5-flash-lite は毎分 15・1 日 500、gemini-3.8-flash は毎分 5・1 日 10〜20 前後。 上限は変わる。 $$ gemini-3.5-flash-lite は毎分 15・1 日 500、gemini-3.8-flash は毎分 5・1 日 10\\sim20 前後。前後。 $$ ©MATSUO-IWASAWA LAB, THE UNIVERSITY OF TOKYO\n\n[block_id:b1bc2fb7-c382-4a7a-9b11-4f198f7a13b7]\n[第8回_講義資料]\nトレース：1回の回答の中身を見て、原因を探す - 2／4 何を記録すれば、再現し、比べられるか？- run で「下がった」と分かったら、トレースで「なぜ」を探す - 演習ではゲートの実行で、1件ずつの回答のトレースがMLflowに残る（第5回の --trace と同じ中身を画面で開ける） - 演習 - トレースに残るもの：検索クエリ、検索の回数と結果、ツール呼び出し、トークン数、各段階の時間 **�び出し、トークン数、各段階の時間 **Figure: MLflowによる検索エージェントのトレース例** MLflowのUI画面が示されている。左側には 'Spans' として複数のプロセス（Agent.run_sync、Agent.run、FunctionModel.request、search_materialsなど）が階層的に表示され、それぞれの実行時間も記載されている。 中央には 'search_materials' の詳細が表示されており、Inputsとして 'LoRA学習する部分'、Outputsとして 'error: レート制限に達しました。 1分ほど待ってから再実行してください。1分ほど待ってから再実行してください。 ' および 'results: []' が含まれる。 これは2回目の検索でエラーが発生し、結果が空で返却されたことを示している。 全体として、各段階の呼び出し、結果、エラー内容が可視化されている。全体として、各段階の呼び出し、結果、エラー内容が可視化されている。 - 例：正答率が下がった run から、1件の回答のトレースを開く - 2回目の検索がエラーを返し、結果は空（[]）。2回目の検索がエラーを返し、結果は空（[]）。 状態はSuccessのまま回答している - 画面：演習のエージェントを偽のモデルで動かした例（MLflow 3.18.0） - AIエンジニアリング実践講座2026 第8回 MLOps とライフサイクル管理 - © Matsuo-Iwasawa Lab, The University of Tokyo - 25"}}
+
+data: {"type":"text-start","id":"2c5a1edf-5d2d-4cdf-befd-c2fff0e2d183"}
+
+data: {"type":"text-delta","id":"2c5a1edf-5d2d-4cdf-befd-c2fff0e2d183","delta":"講"}
+
+data: {"type":"text-delta","id":"2c5a1edf-5d2d-4cdf-befd-c2fff0e2d183","delta":"義資料（例：第3回 演習講義資料など）によると、レート制限（42"}
+
+data: {"type":"text-delta","id":"2c5a1edf-5d2d-4cdf-befd-c2fff0e2d183","delta":"9エラー）に達した場合は、以下の対処法をとることが推奨されています。\n\n* **1分ほど待ってから再"}
+
+data: {"type":"text-delta","id":"2c5a1edf-5d2d-4cdf-befd-c2fff0e2d183","delta":"実行する**\n* それでもエラーが続く場合は、環境変数 `AIE_MODEL=gemini-3.1-flash"}
+
+data: {"type":"text-delta","id":"2c5a1edf-5d2d-4cdf-befd-c2fff0e2d183","delta":"-lite` を指定して実行する"}
+
+data: {"type":"text-end","id":"2c5a1edf-5d2d-4cdf-befd-c2fff0e2d183"}
+
+data: {"type":"source-document","sourceType":"material","mediaType":"application/pdf","title":"第3回 演習講義資料 予習用","excerpt":"うまくいかないとき エージェントは 1 つの質問で LLM を複数回呼ぶので、第1回より早くレート制限に達する。- 表示・状況 - レート制限に達しました（429） - モデルが混み合っています（503） - 環境変数 GEMINI_API_KEY が見つかりません - make_quiz が呼ばれない - lec03-start が見つからない - a branch named 'lec03' already exists - git pull で CONFLICT と出た - pytest が失敗する - 対処 - 1 分ほど待って再実行する - 少し待って再実行。少し待って再実行。 続くなら AIE_MODEL=gemini-3.1-flash-lite を付けて実行 - secret の Repository access に自分の fork があるか確認 → Codespaces を停止して再度開く - --list-tools で一覧にあるか確認。 無ければ登録漏れ、あれば docstring と INSTRUCTIONS を見直す - 手順 1 の git fetch ... tag lec03-start を実行したか確認する - lec03 はもう作ってある。はもう作ってある。 git switch lec03 で切り替える - git merge--abort で元に戻す（変更は消えない）→ 手順 1 の右の方法（lec03-start）で始める - エラーの最後の行を読む。 import の書き忘れ、関数名の打ち間違いが多い ©MATSUO-IWASAWA LAB, THE UNIVERSITY OF TOKYO","materialId":"ce594194-9c6f-4a91-8c45-7cdecde65679","documentType":"file","externalUrl":null,"pageNumber":13}
+
+data: {"type":"data-sequence","data":{"sequenceId":"9764381c-7006-460a-a19b-283105a8ce34","parentSequenceId":null,"siblingIndex":0,"siblingCount":1,"siblingIds":["9764381c-7006-460a-a19b-283105a8ce34"]}}
+
+data: {"type":"finish-step"}
+
+data: {"type":"finish","reason":"stop"}
+
+data: [DONE]
+

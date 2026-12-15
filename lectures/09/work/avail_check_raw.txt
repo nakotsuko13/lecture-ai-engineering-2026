@@ -1,0 +1,24 @@
+data: {"type":"start","messageId":"3b67b418-38cd-4eca-afb2-28b83a748ea7"}
+
+data: {"type":"data-thread","data":{"threadId":"9aa38314-2912-44ed-8811-e914d6fa445c","requestToken":"1cde8001-c18d-4593-a890-aa2922271f5b"}}
+
+data: {"type":"start-step"}
+
+data: {"type":"text-start","id":"e325e23f-ca37-4a46-828c-ae1784fa8d34"}
+
+data: {"type":"text-delta","id":"e325e23f-ca37-4a46-828c-ae1784fa8d34","delta":"こんにちは！"}
+
+data: {"type":"text-delta","id":"e325e23f-ca37-4a46-828c-ae1784fa8d34","delta":"何かお手伝いできることはありますか？学習に関する質問などがあれば、気軽"}
+
+data: {"type":"text-delta","id":"e325e23f-ca37-4a46-828c-ae1784fa8d34","delta":"にお知らせください。"}
+
+data: {"type":"text-end","id":"e325e23f-ca37-4a46-828c-ae1784fa8d34"}
+
+data: {"type":"data-sequence","data":{"sequenceId":"e3114f36-49ef-40a0-aa89-16b8e44c071f","parentSequenceId":null,"siblingIndex":0,"siblingCount":1,"siblingIds":["e3114f36-49ef-40a0-aa89-16b8e44c071f"]}}
+
+data: {"type":"finish-step"}
+
+data: {"type":"finish","reason":"stop"}
+
+data: [DONE]
+

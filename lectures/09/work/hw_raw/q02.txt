@@ -1,0 +1,52 @@
+data: {"type":"start","messageId":"3550574d-c91b-41f4-b95b-6c1f7d25f51a"}
+
+data: {"type":"data-thread","data":{"threadId":"008b7251-93d0-428d-b18c-04d8cee791bb","requestToken":"6c66aca2-8a94-4c47-a30f-d17e25a867da"}}
+
+data: {"type":"start-step"}
+
+data: {"type":"tool-input-start","toolCallId":"call_16813742616200172643","toolName":"keyword_search"}
+
+data: {"type":"tool-input-available","toolCallId":"call_16813742616200172643","toolName":"keyword_search","input":{"query":"3レベル"}}
+
+data: {"type":"tool-output-available","toolCallId":"call_16813742616200172643","output":{"result":"[block_id:ecd1794a-d494-460a-9e90-6344b25ad42f]\n[第6回 演習講義資料‗予習用]\nSTEP 2：エージェントに質問して、ツールの呼び出しを見る 約 4 分｜ゴール：質問に答えるとき、MCP サーバーのツールが呼ばれていることを確かめる - コマンド（第3回の演習と同じ質問です） - uv run python -m app.mcp_agent --trace - \"AIE2026の講座の宿題にある「3レベル」とは何ですか？\"AIE2026の講座の宿題にある「3レベル」とは何ですか？ \" - 表示の --- trace --- より下で確かめること - ・[tool call] の行に、glossary_search_glossaryと、モデルが決めた引数が出ています - ・[tool return] の行に、MCP サーバーが返した用語集の内容が出ています - ・[usage] の行の「モデル応答」は2回以上です。の行の「モデル応答」は2回以上です。 1回目でツールを呼び、2回目でその結果を読んで答えるためです **Figure: ツール呼び出しの表示例とtrace内容** 右側の図は、MCPサーバーとモデルの構成例と実行時のtrace表示例を示している。右側の図は、MCPサーバーとモデルの構成例と実行時のtrace表示例を示している。 上部にはコマンド起動、サーバー、モデル、ツール（glossary）などの構成要素が並び、trace内には[tool call]や[tool return]などの行が記録されている。return]などの行が記録されている。 [tool call]ではglossary_search_glossary({'query': 'Bベル'})のような関数呼び出し、[tool return]ではglossary_search_glossary -> [{\"term\": \"宿題の3レベル\", ...}] のような返却結果、[usage]には入出力トークンとモデル応答回数が表示されている。のような返却結果、[usage]には入出力トークンとモデル応答回数が表示されている。 各行や項目は色枠で強調されており、ツール呼び出しの流れと応答内容が視覚的に把握できる。 - 第3回との違い：第3回では、エージェントがこの関数を直接呼びました。第3回との違い：第3回では、エージェントがこの関数を直接呼びました。 第4回では、MCP サーバーが関数を呼び、結果をエージェントに返しています\n\n[block_id:84f434db-348d-4712-8709-06cb5a346371]\n[第6回 演習講義資料]\nSTEP 2：エージェントに質問して、ツールの呼び出しを見る 約 4 分｜ゴール：質問に答えるとき、MCP サーバーのツールが呼ばれていることを確かめる - コマンド（第3回の演習と同じ質問です） - uv run python -m app.mcp_agent --trace \\ - AIE2026の講座の宿題にある「3レベル」とは何ですか？AIE2026の講座の宿題にある「3レベル」とは何ですか？ - 表示の --- trace --- より下で確かめること - ・[tool call] の行に、glossary_search_glossaryと、モデルが決めた引数が出ています - ・[tool return] の行に、MCP サーバーが返した用語集の内容が出ています - ・[usage] の行の「モデル応答」は2回以上です。の行の「モデル応答」は2回以上です。 1回目でツールを呼び、2回目でその結果を読んで答えるためです **Figure: ツール呼び出しのtrace表示例** 右側のダークブルー領域には、MCPサーバーとモデル、ツールの情報がコード形式で表示されている。trace表示には、[tool call]でglossary_search_glossary({'query': 'Bベル'})の呼び出し、[tool return]でglossary_search_glossary -> [{'term': '宿題の3レベル', ...}]の返却、[usage]で入力・出力トークン数とモデル応答2回が記録されている。...}]の返却、[usage]で入力・出力トークン数とモデル応答2回が記録されている。 これにより、実際にツールが呼ばれていることやサーバーから返った用語集データ、モデルの応答回数が把握できる。 - 第3回との違い：第3回では、エージェントがこの関数を直接呼びました。第3回との違い：第3回では、エージェントがこの関数を直接呼びました。 第4回では、MCP サーバーが関数を呼び、結果をエージェントに返しています\n\n[block_id:f78d3c6c-98d9-451f-898d-5aa8f2d09d93]\n[第5回 演習講義資料‗予習用]\n宿題：どれか1つで完了 基礎・実装・発展から1つ選びます。 どれか1つに取り組めば完了です。 **Figure: 宿題レベル別取り組み内容・残すもの一覧表** 表は「基礎」「実装」「発展」の3レベルごとの課題内容と、成果物として残すべきポイントを整理したもの。左列はレベル、中央列は具体的な取り組み内容（例：基礎では指示文・ツール説明・検索件数の変更とtrace比較、実装では取得処理改良と比較、発展ではTree/Graphの改良とRAG比較）、右列は変更箇所や比較結果、データ構造など成果物の観点。各セルには対応する内容が日本語で記載されている。 赤枠で区切られている。 進め方は次の2枚。 提出は answer.md の「宿題」欄にまとめます。 AIエンジニアリング実践講座 2026\n\n[block_id:b95b6c8e-bab5-47d5-ac32-ec0b53f295e8]\n[第3回 演習講義資料 予習用]\n手順2 第1回と同じ質問をエージェントに投げる 第1回の app.ask と同じ質問を、用語集を検索できるエージェントに投げ、答えを比べる。 - コマンド - uv run python -m app.agent \"AIE2026の講座の宿題にある『3レベル』とは何ですか？\" - 第1回 app.ask（素の LLM） - ・講座のことを知らない - ・「分からない」か、一般論でもっともらしく答える - 第3回 app.agent - ・用語集を検索してから答える - ・基礎・実装・発展、どれか1つで完了 - 確かめること - ・data/glossary.json の定義と合っているか - ・最後に関係する回が示されているか 正しい内容は dataに関係する回が示されているか 正しい内容は data/glossary.json の homework-levels にある。第1回の答えと比べる ©MATSUO-IWASAWA LAB, THE UNIVERSITY OF TOKYO\n\n[block_id:09ab368f-5d8e-46ee-8578-a48ad01f5158]\n[第3回 演習講義資料]\n手順２ 第1回と同じ質問をエージェントに投げる 第1回の app.ask と同じ質問を、用語集を検索できるエージェントに投げ、答えを比べる。 - コマンド - uv run python -m app.agent \"AIE2026の講座の宿題にある『3レベル』とは何ですか？\" - 第1回 app.ask（素の LLM） - ・講座のことを知らない - ・「分からない」か、一般論でもっともらしく答える - 第3回 app.agent - ・用語集を検索してから答える - ・基礎・実装・発展、どれか1つで完了 - 確かめること - ・data/glossary.json の定義と合っているか - ・最後に関係する回が示されているか 正しい内容は dataに関係する回が示されているか 正しい内容は data/glossary.json の homework-levels にある。第1回の答えと比べる ©MATSUO-IWASAWA LAB, THE UNIVERSITY OF TOKYO"}}
+
+data: {"type":"tool-input-start","toolCallId":"call_5421030952080083200","toolName":"keyword_search"}
+
+data: {"type":"tool-input-available","toolCallId":"call_5421030952080083200","toolName":"keyword_search","input":{"query":"glossary.json homework-levels"}}
+
+data: {"type":"tool-output-available","toolCallId":"call_5421030952080083200","output":{"result":"[block_id:b95b6c8e-bab5-47d5-ac32-ec0b53f295e8]\n[第3回 演習講義資料 予習用]\n手順2 第1回と同じ質問をエージェントに投げる 第1回の app.ask と同じ質問を、用語集を検索できるエージェントに投げ、答えを比べる。 - コマンド - uv run python -m app.agent \"AIE2026の講座の宿題にある『3レベル』とは何ですか？\" - 第1回 app.ask（素の LLM） - ・講座のことを知らない - ・「分からない」か、一般論でもっともらしく答える - 第3回 app.agent - ・用語集を検索してから答える - ・基礎・実装・発展、どれか1つで完了 - 確かめること - ・data/glossary.json の定義と合っているか - ・最後に関係する回が示されているか 正しい内容は dataに関係する回が示されているか 正しい内容は data/glossary.json の homework-levels にある。第1回の答えと比べる ©MATSUO-IWASAWA LAB, THE UNIVERSITY OF TOKYO\n\n[block_id:09ab368f-5d8e-46ee-8578-a48ad01f5158]\n[第3回 演習講義資料]\n手順２ 第1回と同じ質問をエージェントに投げる 第1回の app.ask と同じ質問を、用語集を検索できるエージェントに投げ、答えを比べる。 - コマンド - uv run python -m app.agent \"AIE2026の講座の宿題にある『3レベル』とは何ですか？\" - 第1回 app.ask（素の LLM） - ・講座のことを知らない - ・「分からない」か、一般論でもっともらしく答える - 第3回 app.agent - ・用語集を検索してから答える - ・基礎・実装・発展、どれか1つで完了 - 確かめること - ・data/glossary.json の定義と合っているか - ・最後に関係する回が示されているか 正しい内容は dataに関係する回が示されているか 正しい内容は data/glossary.json の homework-levels にある。第1回の答えと比べる ©MATSUO-IWASAWA LAB, THE UNIVERSITY OF TOKYO\n\n[block_id:1b31f1b4-cd0d-471e-9ed2-1677b0681f81]\n[第一回 　演習資料]\n手順5 観察するポイント 同じ質問でも実行ごとに答えが変わる。 知らないことでも確信を持って答えることがある。 余裕があれば、ほかの講座に固有の質問も試す - uv run python -m app.ask \"AIE2026の講座で使う『lecNN タグ』とは何ですか？ \" - uv run python -m app.ask \"AIE2026の第2回では何を学びますか？\"AIE2026の第2回では何を学びますか？ \" - 一般的な用語 - おおむね正しく答える - 講座に固有のこと - 知らないので「分からない」か、一般論でもっともらしく答える - 繰り返したとき - 実行ごとに答えが変わる。実行ごとに答えが変わる。 確信を持って間違えることがある 正しい内容はdata/glossary.json の homework-levels にある。 モデルの答えと比べる。 ©MATSUO-IWASAWA LAB, THE UNIVERSITY OF TOKYO\n\n[block_id:39a9f735-6732-4b9e-a96e-5d2dcc22002e]\n[第一回 　演習資料]\n手順5 LLMに質問する 一般的な用語と、講座に固有のことを質問し、答え方の違いを見る。 uv run python -m app.ask \"LoRAとは何ですか？ \" - 一般的な用語 - おおむね正しい答えが返る - uv run python -m app.ask \"AIE2026の講座の宿題にある『3レベル』とは何ですか？\"AIE2026の講座の宿題にある『3レベル』とは何ですか？ \" - 講座に固有の「宿題の3レベル」 - 素のLLMは講座のことを知らないため、「分からない」と答えるか、一般論でもっともらしく答える 正しい内容はdata/glossary.jsonのhomework-levelsにある。 モデルの答えと比べる。モデルの答えと比べる。 ©MATSUO-IWASAWA LAB, THE UNIVERSITY OF TOKYO"}}
+
+data: {"type":"text-start","id":"405654bf-fa33-4deb-964a-a15e4c36dab0"}
+
+data: {"type":"text-delta","id":"405654bf-fa33-4deb-964a-a15e4c36dab0","delta":"AIE"}
+
+data: {"type":"text-delta","id":"405654bf-fa33-4deb-964a-a15e4c36dab0","delta":"2026（AIエンジニアリング実践講座）の講座教材によると"}
+
+data: {"type":"text-delta","id":"405654bf-fa33-4deb-964a-a15e4c36dab0","delta":"、宿題における「3レベル」とは、**「基礎」「実装」「発展」**の3つのレベルを指しています。\n\nこの"}
+
+data: {"type":"text-delta","id":"405654bf-fa33-4deb-964a-a15e4c36dab0","delta":"講座の宿題は、これら3つのレベルの中からどれか1つを選んで取り組めば完了となる仕組みになっています。それぞれのレベル"}
+
+data: {"type":"text-delta","id":"405654bf-fa33-4deb-964a-a15e4c36dab0","delta":"で以下のような取り組みや成果物が想定されています。\n\n* **基礎**: 指示文やツール説明、検索件数の"}
+
+data: {"type":"text-delta","id":"405654bf-fa33-4deb-964a-a15e4c36dab0","delta":"変更などを行い、traceの比較などを行うレベル\n* **実装**: 取得処理の改良や比較を行うレベル\n"}
+
+data: {"type":"text-delta","id":"405654bf-fa33-4deb-964a-a15e4c36dab0","delta":"* **発展**: TreeやGraphの改良、RAGの比較などを行うレベル\n\n（※具体的な内容や取り組み"}
+
+data: {"type":"text-delta","id":"405654bf-fa33-4deb-964a-a15e4c36dab0","delta":"の詳細は、演習の進度や各回の講義資料・`data/glossary.json`なども"}
+
+data: {"type":"text-delta","id":"405654bf-fa33-4deb-964a-a15e4c36dab0","delta":"あわせて確認してみてください。）"}
+
+data: {"type":"text-end","id":"405654bf-fa33-4deb-964a-a15e4c36dab0"}
+
+data: {"type":"source-document","sourceType":"material","mediaType":"application/pdf","title":"第5回 演習講義資料‗予習用","excerpt":"宿題：どれか1つで完了 基礎・実装・発展から1つ選びます。 どれか1つに取り組めば完了です。 **Figure: 宿題レベル別取り組み内容・残すもの一覧表** 表は「基礎」「実装」「発展」の3レベルごとの課題内容と、成果物として残すべきポイントを整理したもの。左列はレベル、中央列は具体的な取り組み内容（例：基礎では指示文・ツール説明・検索件数の変更とtrace比較、実装では取得処理改良と比較、発展ではTree/Graphの改良とRAG比較）、右列は変更箇所や比較結果、データ構造など成果物の観点。各セルには対応する内容が日本語で記載されている。 赤枠で区切られている。 進め方は次の2枚。 提出は answer.md の「宿題」欄にまとめます。 AIエンジニアリング実践講座 2026","materialId":"a4d7b007-7124-4ee1-9083-a006502ccd2e","documentType":"file","externalUrl":null,"pageNumber":24}
+
+data: {"type":"source-document","sourceType":"material","mediaType":"application/pdf","title":"第3回 演習講義資料 予習用","excerpt":"手順2 第1回と同じ質問をエージェントに投げる 第1回の app.ask と同じ質問を、用語集を検索できるエージェントに投げ、答えを比べる。 - コマンド - uv run python -m app.agent \"AIE2026の講座の宿題にある『3レベル』とは何ですか？\" - 第1回 app.ask（素の LLM） - ・講座のことを知らない - ・「分からない」か、一般論でもっともらしく答える - 第3回 app.agent - ・用語集を検索してから答える - ・基礎・実装・発展、どれか1つで完了 - 確かめること - ・data/glossary.json の定義と合っているか - ・最後に関係する回が示されているか 正しい内容は dataに関係する回が示されているか 正しい内容は data/glossary.json の homework-levels にある。第1回の答えと比べる ©MATSUO-IWASAWA LAB, THE UNIVERSITY OF TOKYO","materialId":"ce594194-9c6f-4a91-8c45-7cdecde65679","documentType":"file","externalUrl":null,"pageNumber":7}
+
+data: {"type":"data-sequence","data":{"sequenceId":"78128ad3-5b80-4e34-9789-cf2fa77e18f3","parentSequenceId":null,"siblingIndex":0,"siblingCount":1,"siblingIds":["78128ad3-5b80-4e34-9789-cf2fa77e18f3"]}}
+
+data: {"type":"finish-step"}
+
+data: {"type":"finish","reason":"stop"}
+
+data: [DONE]
+
